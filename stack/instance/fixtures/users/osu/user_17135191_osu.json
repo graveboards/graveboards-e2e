@@ -1,0 +1,619 @@
+{
+  "avatar_url": "https://a.ppy.sh/17135191?1720711477.jpeg",
+  "country_code": "ES",
+  "default_group": "default",
+  "id": 17135191,
+  "is_active": false,
+  "is_bot": false,
+  "is_deleted": false,
+  "is_online": false,
+  "is_supporter": false,
+  "last_visit": "2026-05-13T18:01:50+00:00",
+  "pm_friends_only": false,
+  "profile_colour": null,
+  "username": "Senapi brrr",
+  "cover_url": "https://assets.ppy.sh/user-profile-covers/17135191/fd30c724fa03345334b3a0ec6a7480d64ce9542bf0e95ac0d98797e28da7bb30.gif",
+  "discord": "saenapi",
+  "has_supported": true,
+  "interests": "nanakusa nazuna",
+  "join_date": "2020-05-22T09:24:01+00:00",
+  "location": null,
+  "max_blocks": 100,
+  "max_friends": 500,
+  "occupation": null,
+  "playmode": "osu",
+  "playstyle": [
+    "keyboard",
+    "tablet"
+  ],
+  "post_count": 2,
+  "profile_hue": null,
+  "profile_order": [
+    "me",
+    "top_ranks",
+    "historical",
+    "recent_activity",
+    "beatmaps",
+    "medals",
+    "kudosu"
+  ],
+  "title": null,
+  "title_url": null,
+  "twitter": "locosenpai",
+  "website": null,
+  "country": {
+    "code": "ES",
+    "name": "Spain"
+  },
+  "cover": {
+    "custom_url": "https://assets.ppy.sh/user-profile-covers/17135191/fd30c724fa03345334b3a0ec6a7480d64ce9542bf0e95ac0d98797e28da7bb30.gif",
+    "url": "https://assets.ppy.sh/user-profile-covers/17135191/fd30c724fa03345334b3a0ec6a7480d64ce9542bf0e95ac0d98797e28da7bb30.gif",
+    "id": null
+  },
+  "kudosu": {
+    "available": 0,
+    "total": 0
+  },
+  "account_history": [],
+  "active_tournament_banner": null,
+  "active_tournament_banners": [],
+  "badges": [],
+  "beatmap_playcounts_count": 3592,
+  "comments_count": 0,
+  "current_season_stats": null,
+  "current_user_attributes": null,
+  "daily_challenge_user_stats": {
+    "daily_streak_best": 0,
+    "daily_streak_current": 0,
+    "last_update": "2000-01-01T00:00:00+00:00",
+    "last_weekly_streak": "2000-01-01T00:00:00+00:00",
+    "playcount": 0,
+    "top_10p_placements": 0,
+    "top_50p_placements": 0,
+    "user_id": 17135191,
+    "weekly_streak_best": 0,
+    "weekly_streak_current": 0
+  },
+  "favourite_beatmapset_count": 6,
+  "follower_count": 26,
+  "graveyard_beatmapset_count": 2,
+  "groups": [],
+  "guest_beatmapset_count": 0,
+  "loved_beatmapset_count": 0,
+  "mapping_follower_count": 0,
+  "matchmaking_stats": [],
+  "monthly_playcounts": [
+    {
+      "start_date": "2020-05-01",
+      "count": 219
+    },
+    {
+      "start_date": "2020-06-01",
+      "count": 326
+    },
+    {
+      "start_date": "2020-07-01",
+      "count": 467
+    },
+    {
+      "start_date": "2020-08-01",
+      "count": 2120
+    },
+    {
+      "start_date": "2020-09-01",
+      "count": 3792
+    },
+    {
+      "start_date": "2020-10-01",
+      "count": 6784
+    },
+    {
+      "start_date": "2020-11-01",
+      "count": 5244
+    },
+    {
+      "start_date": "2020-12-01",
+      "count": 6131
+    },
+    {
+      "start_date": "2021-01-01",
+      "count": 4639
+    },
+    {
+      "start_date": "2021-02-01",
+      "count": 3639
+    },
+    {
+      "start_date": "2021-03-01",
+      "count": 4131
+    },
+    {
+      "start_date": "2021-04-01",
+      "count": 3139
+    },
+    {
+      "start_date": "2021-05-01",
+      "count": 3595
+    },
+    {
+      "start_date": "2021-06-01",
+      "count": 2935
+    },
+    {
+      "start_date": "2021-07-01",
+      "count": 2565
+    },
+    {
+      "start_date": "2021-08-01",
+      "count": 2576
+    },
+    {
+      "start_date": "2021-09-01",
+      "count": 1819
+    },
+    {
+      "start_date": "2021-10-01",
+      "count": 1599
+    },
+    {
+      "start_date": "2021-11-01",
+      "count": 63
+    },
+    {
+      "start_date": "2021-12-01",
+      "count": 1134
+    },
+    {
+      "start_date": "2022-01-01",
+      "count": 1468
+    },
+    {
+      "start_date": "2022-02-01",
+      "count": 1731
+    },
+    {
+      "start_date": "2022-03-01",
+      "count": 1591
+    },
+    {
+      "start_date": "2022-04-01",
+      "count": 1475
+    },
+    {
+      "start_date": "2022-10-01",
+      "count": 12
+    },
+    {
+      "start_date": "2022-11-01",
+      "count": 2169
+    },
+    {
+      "start_date": "2022-12-01",
+      "count": 2053
+    },
+    {
+      "start_date": "2023-01-01",
+      "count": 1666
+    },
+    {
+      "start_date": "2023-02-01",
+      "count": 1460
+    },
+    {
+      "start_date": "2023-03-01",
+      "count": 736
+    },
+    {
+      "start_date": "2023-04-01",
+      "count": 197
+    },
+    {
+      "start_date": "2023-05-01",
+      "count": 1182
+    },
+    {
+      "start_date": "2023-07-01",
+      "count": 53
+    },
+    {
+      "start_date": "2023-08-01",
+      "count": 593
+    },
+    {
+      "start_date": "2023-09-01",
+      "count": 947
+    },
+    {
+      "start_date": "2023-10-01",
+      "count": 872
+    },
+    {
+      "start_date": "2023-11-01",
+      "count": 626
+    },
+    {
+      "start_date": "2023-12-01",
+      "count": 265
+    },
+    {
+      "start_date": "2024-06-01",
+      "count": 132
+    },
+    {
+      "start_date": "2024-07-01",
+      "count": 304
+    },
+    {
+      "start_date": "2024-08-01",
+      "count": 523
+    },
+    {
+      "start_date": "2024-09-01",
+      "count": 345
+    },
+    {
+      "start_date": "2024-10-01",
+      "count": 15
+    },
+    {
+      "start_date": "2024-11-01",
+      "count": 16
+    },
+    {
+      "start_date": "2025-03-01",
+      "count": 8
+    },
+    {
+      "start_date": "2025-08-01",
+      "count": 3
+    },
+    {
+      "start_date": "2026-04-01",
+      "count": 1
+    }
+  ],
+  "nominated_beatmapset_count": 0,
+  "page": {
+    "html": "<div class='bbcode bbcode--profile-page'><span style=\"font-size:150%;\">nothing interesting here </span><br /><br /><a rel=\"nofollow\" href=\"https://myanimelist.net/profile/locosenapi\">MyAnimeList profile</a><br /><br /><a rel=\"nofollow\" href=\"https://m.youtube.com/channel/UCZVGBTDlRKLuHdICVNmMS7g\">Here to see how much i suck (=\u00b4\u2200\uff40)</a><br /><br /><div class=\"js-spoilerbox bbcode-spoilerbox\"><a class=\"js-spoilerbox__link bbcode-spoilerbox__link\" href=\"#\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">things</span></a><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\">Tablet: Cth-480 S<br /><a rel=\"nofollow\" href=\"https://imgur-archive.ppy.sh/Y4dDwLp.png\">Area</a><br />Wacom Drivers<br />Hover :^)<br />Keyboard: HyperX Alloy Origins Core (Red Switches)</div></div></div>",
+    "raw": "[size=150]nothing interesting here [/size]\n\n[url=https://myanimelist.net/profile/locosenapi]MyAnimeList profile[/url]\n\n[url=https://m.youtube.com/channel/UCZVGBTDlRKLuHdICVNmMS7g]Here to see how much i suck (=\u00b4\u2200\uff40)[/url]\n\n[box=things]Tablet: Cth-480 S\n[url=https://imgur-archive.ppy.sh/Y4dDwLp.png]Area[/url]\nWacom Drivers\nHover :^)\nKeyboard: HyperX Alloy Origins Core (Red Switches)[/box]"
+  },
+  "pending_beatmapset_count": 0,
+  "previous_usernames": [
+    "LocoSenpai"
+  ],
+  "rank_highest": {
+    "rank": 1285,
+    "updated_at": "2022-04-18T18:39:28Z"
+  },
+  "ranked_beatmapset_count": 0,
+  "replays_watched_counts": [
+    {
+      "start_date": "2020-09-01",
+      "count": 1
+    },
+    {
+      "start_date": "2022-04-01",
+      "count": 8
+    }
+  ],
+  "scores_best_count": 200,
+  "scores_first_count": 0,
+  "scores_pinned_count": 2,
+  "scores_recent_count": 0,
+  "statistics": {
+    "count_100": 988844,
+    "count_300": 11129131,
+    "count_50": 104465,
+    "count_miss": 337833,
+    "level": {
+      "current": 100,
+      "progress": 44
+    },
+    "global_rank": 80463,
+    "global_rank_percent": 0.029577570406770167,
+    "global_rank_exp": null,
+    "pp": 5522.31,
+    "pp_exp": 0,
+    "ranked_score": 7046671007,
+    "hit_accuracy": 98.6093,
+    "accuracy": 0.986093,
+    "play_count": 77338,
+    "play_time": 3430602,
+    "total_score": 71426241120,
+    "total_hits": 12222440,
+    "maximum_combo": 1955,
+    "replays_watched_by_others": 9,
+    "is_ranked": true,
+    "grade_counts": {
+      "ss": 0,
+      "ssh": 0,
+      "s": 40,
+      "sh": 9,
+      "a": 219
+    },
+    "country_rank": 660,
+    "rank": {
+      "country": 660
+    }
+  },
+  "support_level": 0,
+  "team": null,
+  "user_achievements": [
+    {
+      "achieved_at": "2024-08-21T10:52:05Z",
+      "achievement_id": 132
+    },
+    {
+      "achieved_at": "2022-12-22T17:23:05Z",
+      "achievement_id": 124
+    },
+    {
+      "achieved_at": "2022-12-14T16:24:59Z",
+      "achievement_id": 176
+    },
+    {
+      "achieved_at": "2022-12-11T20:48:45Z",
+      "achievement_id": 126
+    },
+    {
+      "achieved_at": "2022-12-11T20:48:45Z",
+      "achievement_id": 39
+    },
+    {
+      "achieved_at": "2022-12-03T11:39:13Z",
+      "achievement_id": 61
+    },
+    {
+      "achieved_at": "2022-11-26T14:45:43Z",
+      "achievement_id": 222
+    },
+    {
+      "achieved_at": "2022-11-03T16:24:39Z",
+      "achievement_id": 68
+    },
+    {
+      "achieved_at": "2022-11-03T16:23:26Z",
+      "achievement_id": 67
+    },
+    {
+      "achieved_at": "2022-11-03T15:40:05Z",
+      "achievement_id": 4
+    },
+    {
+      "achieved_at": "2022-11-03T15:40:05Z",
+      "achievement_id": 3
+    },
+    {
+      "achieved_at": "2022-11-03T15:30:35Z",
+      "achievement_id": 272
+    },
+    {
+      "achieved_at": "2022-11-03T15:30:35Z",
+      "achievement_id": 60
+    },
+    {
+      "achieved_at": "2022-11-03T15:30:35Z",
+      "achievement_id": 1
+    },
+    {
+      "achieved_at": "2022-11-03T15:17:36Z",
+      "achievement_id": 59
+    },
+    {
+      "achieved_at": "2022-11-03T15:14:43Z",
+      "achievement_id": 122
+    },
+    {
+      "achieved_at": "2022-11-03T15:14:43Z",
+      "achievement_id": 58
+    },
+    {
+      "achieved_at": "2022-11-03T15:14:43Z",
+      "achievement_id": 28
+    },
+    {
+      "achieved_at": "2022-11-03T15:14:43Z",
+      "achievement_id": 22
+    },
+    {
+      "achieved_at": "2022-11-03T15:14:43Z",
+      "achievement_id": 21
+    },
+    {
+      "achieved_at": "2022-11-03T15:14:43Z",
+      "achievement_id": 20
+    }
+  ],
+  "rank_history": {
+    "mode": "osu",
+    "data": [
+      80224,
+      80270,
+      80309,
+      80346,
+      80385,
+      80418,
+      80458,
+      80496,
+      80539,
+      80587,
+      80629,
+      80669,
+      80710,
+      80753,
+      80802,
+      80843,
+      80897,
+      80948,
+      81007,
+      81043,
+      81088,
+      81133,
+      81181,
+      81221,
+      81272,
+      81300,
+      81327,
+      81366,
+      81398,
+      81447,
+      81480,
+      81532,
+      81574,
+      81613,
+      81659,
+      81701,
+      81736,
+      81777,
+      81812,
+      81863,
+      81920,
+      81972,
+      82022,
+      82071,
+      82121,
+      82156,
+      82221,
+      82266,
+      82313,
+      82367,
+      82405,
+      82466,
+      82515,
+      82568,
+      82633,
+      82685,
+      82748,
+      82794,
+      82841,
+      82892,
+      82956,
+      78664,
+      78760,
+      78858,
+      78953,
+      79035,
+      79108,
+      79178,
+      79231,
+      79298,
+      79360,
+      79420,
+      79482,
+      79549,
+      79609,
+      79662,
+      79729,
+      79799,
+      79866,
+      79943,
+      79997,
+      80052,
+      80120,
+      80191,
+      80238,
+      80288,
+      80338,
+      80398,
+      80463,
+      80463
+    ]
+  },
+  "rankHistory": {
+    "mode": "osu",
+    "data": [
+      80224,
+      80270,
+      80309,
+      80346,
+      80385,
+      80418,
+      80458,
+      80496,
+      80539,
+      80587,
+      80629,
+      80669,
+      80710,
+      80753,
+      80802,
+      80843,
+      80897,
+      80948,
+      81007,
+      81043,
+      81088,
+      81133,
+      81181,
+      81221,
+      81272,
+      81300,
+      81327,
+      81366,
+      81398,
+      81447,
+      81480,
+      81532,
+      81574,
+      81613,
+      81659,
+      81701,
+      81736,
+      81777,
+      81812,
+      81863,
+      81920,
+      81972,
+      82022,
+      82071,
+      82121,
+      82156,
+      82221,
+      82266,
+      82313,
+      82367,
+      82405,
+      82466,
+      82515,
+      82568,
+      82633,
+      82685,
+      82748,
+      82794,
+      82841,
+      82892,
+      82956,
+      78664,
+      78760,
+      78858,
+      78953,
+      79035,
+      79108,
+      79178,
+      79231,
+      79298,
+      79360,
+      79420,
+      79482,
+      79549,
+      79609,
+      79662,
+      79729,
+      79799,
+      79866,
+      79943,
+      79997,
+      80052,
+      80120,
+      80191,
+      80238,
+      80288,
+      80338,
+      80398,
+      80463,
+      80463
+    ]
+  },
+  "ranked_and_approved_beatmapset_count": 0,
+  "unranked_beatmapset_count": 0
+}

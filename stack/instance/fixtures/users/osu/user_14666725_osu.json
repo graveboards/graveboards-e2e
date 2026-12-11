@@ -1,0 +1,2292 @@
+{
+  "avatar_url": "https://a.ppy.sh/14666725?1774452953.jpeg",
+  "country_code": "SI",
+  "default_group": "default",
+  "id": 14666725,
+  "is_active": true,
+  "is_bot": false,
+  "is_deleted": false,
+  "is_online": false,
+  "is_supporter": true,
+  "last_visit": "2026-08-07T21:38:44+00:00",
+  "pm_friends_only": false,
+  "profile_colour": null,
+  "username": "Sirek",
+  "cover_url": "https://assets.ppy.sh/user-profile-covers/14666725/9888beeeb8abb5eb9f596113bd5fddb9ebc359018d0326876df0df9f831b22c0.png",
+  "discord": "nulldelta.o",
+  "has_supported": true,
+  "interests": "Topology",
+  "join_date": "2019-06-15T15:34:05+00:00",
+  "location": "The Universe",
+  "max_blocks": 200,
+  "max_friends": 1000,
+  "occupation": "Mathematics",
+  "playmode": "osu",
+  "playstyle": [
+    "keyboard",
+    "tablet"
+  ],
+  "post_count": 124,
+  "profile_hue": 257,
+  "profile_order": [
+    "me",
+    "recent_activity",
+    "top_ranks",
+    "historical",
+    "beatmaps",
+    "medals",
+    "kudosu"
+  ],
+  "title": null,
+  "title_url": null,
+  "twitter": "sirekosu",
+  "website": null,
+  "country": {
+    "code": "SI",
+    "name": "Slovenia"
+  },
+  "cover": {
+    "custom_url": "https://assets.ppy.sh/user-profile-covers/14666725/9888beeeb8abb5eb9f596113bd5fddb9ebc359018d0326876df0df9f831b22c0.png",
+    "url": "https://assets.ppy.sh/user-profile-covers/14666725/9888beeeb8abb5eb9f596113bd5fddb9ebc359018d0326876df0df9f831b22c0.png",
+    "id": null
+  },
+  "kudosu": {
+    "available": 0,
+    "total": 0
+  },
+  "account_history": [],
+  "active_tournament_banner": null,
+  "active_tournament_banners": [],
+  "badges": [
+    {
+      "awarded_at": "2022-06-05T22:22:18+00:00",
+      "description": "Beatmap Spotlights: Winter 2022 - osu! (Rhythm Incarnate 1)",
+      "image@2x_url": "https://assets.ppy.sh/profile-badges/spotlights-2022/winter-2022-osu!-ri-2@2x.png",
+      "image_url": "https://assets.ppy.sh/profile-badges/spotlights-2022/winter-2022-osu!-ri-2.png",
+      "url": ""
+    }
+  ],
+  "beatmap_playcounts_count": 39424,
+  "comments_count": 98,
+  "current_season_stats": null,
+  "current_user_attributes": null,
+  "daily_challenge_user_stats": {
+    "daily_streak_best": 30,
+    "daily_streak_current": 0,
+    "last_update": "2025-09-19T00:00:00+00:00",
+    "last_weekly_streak": "2025-09-18T00:00:00+00:00",
+    "playcount": 59,
+    "top_10p_placements": 20,
+    "top_50p_placements": 58,
+    "user_id": 14666725,
+    "weekly_streak_best": 7,
+    "weekly_streak_current": 0
+  },
+  "favourite_beatmapset_count": 347,
+  "follower_count": 801,
+  "graveyard_beatmapset_count": 17,
+  "groups": [],
+  "guest_beatmapset_count": 0,
+  "loved_beatmapset_count": 0,
+  "mapping_follower_count": 14,
+  "matchmaking_stats": [
+    {
+      "first_placements": 1,
+      "is_rating_provisional": true,
+      "plays": 1,
+      "pool_id": 38,
+      "rank": 5704,
+      "rank_percent": 0.045236093707868734,
+      "rating": 1741,
+      "total_points": 0,
+      "user_id": 14666725,
+      "pool": {
+        "active": true,
+        "id": 38,
+        "name": "RP: Season 0",
+        "ruleset_id": 0,
+        "type": "ranked_play",
+        "variant_id": 0
+      }
+    }
+  ],
+  "monthly_playcounts": [
+    {
+      "start_date": "2019-06-01",
+      "count": 966
+    },
+    {
+      "start_date": "2019-07-01",
+      "count": 343
+    },
+    {
+      "start_date": "2019-08-01",
+      "count": 598
+    },
+    {
+      "start_date": "2019-09-01",
+      "count": 768
+    },
+    {
+      "start_date": "2019-10-01",
+      "count": 560
+    },
+    {
+      "start_date": "2019-11-01",
+      "count": 1406
+    },
+    {
+      "start_date": "2019-12-01",
+      "count": 1066
+    },
+    {
+      "start_date": "2020-01-01",
+      "count": 1437
+    },
+    {
+      "start_date": "2020-02-01",
+      "count": 4124
+    },
+    {
+      "start_date": "2020-03-01",
+      "count": 3489
+    },
+    {
+      "start_date": "2020-04-01",
+      "count": 2846
+    },
+    {
+      "start_date": "2020-05-01",
+      "count": 3226
+    },
+    {
+      "start_date": "2020-06-01",
+      "count": 2012
+    },
+    {
+      "start_date": "2020-07-01",
+      "count": 2741
+    },
+    {
+      "start_date": "2020-08-01",
+      "count": 3571
+    },
+    {
+      "start_date": "2020-09-01",
+      "count": 2814
+    },
+    {
+      "start_date": "2020-10-01",
+      "count": 2701
+    },
+    {
+      "start_date": "2020-11-01",
+      "count": 3152
+    },
+    {
+      "start_date": "2020-12-01",
+      "count": 2392
+    },
+    {
+      "start_date": "2021-01-01",
+      "count": 2732
+    },
+    {
+      "start_date": "2021-02-01",
+      "count": 2376
+    },
+    {
+      "start_date": "2021-03-01",
+      "count": 2801
+    },
+    {
+      "start_date": "2021-04-01",
+      "count": 2948
+    },
+    {
+      "start_date": "2021-05-01",
+      "count": 1062
+    },
+    {
+      "start_date": "2021-06-01",
+      "count": 1977
+    },
+    {
+      "start_date": "2021-07-01",
+      "count": 1150
+    },
+    {
+      "start_date": "2021-08-01",
+      "count": 2379
+    },
+    {
+      "start_date": "2021-09-01",
+      "count": 1876
+    },
+    {
+      "start_date": "2021-10-01",
+      "count": 1683
+    },
+    {
+      "start_date": "2021-11-01",
+      "count": 1776
+    },
+    {
+      "start_date": "2021-12-01",
+      "count": 2772
+    },
+    {
+      "start_date": "2022-01-01",
+      "count": 3913
+    },
+    {
+      "start_date": "2022-02-01",
+      "count": 2805
+    },
+    {
+      "start_date": "2022-03-01",
+      "count": 1777
+    },
+    {
+      "start_date": "2022-04-01",
+      "count": 2721
+    },
+    {
+      "start_date": "2022-05-01",
+      "count": 1568
+    },
+    {
+      "start_date": "2022-06-01",
+      "count": 1264
+    },
+    {
+      "start_date": "2022-07-01",
+      "count": 2338
+    },
+    {
+      "start_date": "2022-08-01",
+      "count": 2454
+    },
+    {
+      "start_date": "2022-09-01",
+      "count": 1305
+    },
+    {
+      "start_date": "2022-10-01",
+      "count": 3745
+    },
+    {
+      "start_date": "2022-11-01",
+      "count": 2425
+    },
+    {
+      "start_date": "2022-12-01",
+      "count": 1257
+    },
+    {
+      "start_date": "2023-01-01",
+      "count": 4974
+    },
+    {
+      "start_date": "2023-02-01",
+      "count": 2644
+    },
+    {
+      "start_date": "2023-03-01",
+      "count": 4090
+    },
+    {
+      "start_date": "2023-04-01",
+      "count": 3518
+    },
+    {
+      "start_date": "2023-05-01",
+      "count": 2858
+    },
+    {
+      "start_date": "2023-06-01",
+      "count": 3023
+    },
+    {
+      "start_date": "2023-07-01",
+      "count": 1987
+    },
+    {
+      "start_date": "2023-08-01",
+      "count": 872
+    },
+    {
+      "start_date": "2023-09-01",
+      "count": 69
+    },
+    {
+      "start_date": "2023-10-01",
+      "count": 699
+    },
+    {
+      "start_date": "2023-11-01",
+      "count": 737
+    },
+    {
+      "start_date": "2023-12-01",
+      "count": 1264
+    },
+    {
+      "start_date": "2024-01-01",
+      "count": 1081
+    },
+    {
+      "start_date": "2024-02-01",
+      "count": 596
+    },
+    {
+      "start_date": "2024-03-01",
+      "count": 2592
+    },
+    {
+      "start_date": "2024-04-01",
+      "count": 2190
+    },
+    {
+      "start_date": "2024-05-01",
+      "count": 1776
+    },
+    {
+      "start_date": "2024-06-01",
+      "count": 925
+    },
+    {
+      "start_date": "2024-07-01",
+      "count": 961
+    },
+    {
+      "start_date": "2024-08-01",
+      "count": 2145
+    },
+    {
+      "start_date": "2024-09-01",
+      "count": 2248
+    },
+    {
+      "start_date": "2024-10-01",
+      "count": 1232
+    },
+    {
+      "start_date": "2024-11-01",
+      "count": 547
+    },
+    {
+      "start_date": "2024-12-01",
+      "count": 625
+    },
+    {
+      "start_date": "2025-01-01",
+      "count": 571
+    },
+    {
+      "start_date": "2025-02-01",
+      "count": 981
+    },
+    {
+      "start_date": "2025-03-01",
+      "count": 747
+    },
+    {
+      "start_date": "2025-04-01",
+      "count": 541
+    },
+    {
+      "start_date": "2025-05-01",
+      "count": 1142
+    },
+    {
+      "start_date": "2025-06-01",
+      "count": 826
+    },
+    {
+      "start_date": "2025-07-01",
+      "count": 329
+    },
+    {
+      "start_date": "2025-08-01",
+      "count": 1698
+    },
+    {
+      "start_date": "2025-09-01",
+      "count": 2305
+    },
+    {
+      "start_date": "2025-10-01",
+      "count": 158
+    },
+    {
+      "start_date": "2025-11-01",
+      "count": 558
+    },
+    {
+      "start_date": "2025-12-01",
+      "count": 395
+    },
+    {
+      "start_date": "2026-01-01",
+      "count": 937
+    },
+    {
+      "start_date": "2026-02-01",
+      "count": 663
+    },
+    {
+      "start_date": "2026-03-01",
+      "count": 717
+    },
+    {
+      "start_date": "2026-04-01",
+      "count": 821
+    },
+    {
+      "start_date": "2026-05-01",
+      "count": 1062
+    },
+    {
+      "start_date": "2026-06-01",
+      "count": 876
+    },
+    {
+      "start_date": "2026-07-01",
+      "count": 620
+    },
+    {
+      "start_date": "2026-08-01",
+      "count": 71
+    }
+  ],
+  "nominated_beatmapset_count": 0,
+  "page": {
+    "html": "<div class='bbcode bbcode--profile-page'><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><a rel=\"nofollow\" href=\"https://youtube.com/playlist?list=PLwebhZ4dJqa6JNEXZZwgm0HWnFO9KBF1t&amp;si=f-WZoAI7zDiW7c-v\">&gt;&gt; Sirek's Mind Fragments &lt;&lt;</a></strong></div></div><div class=\"well\"><div class=\"bbcode__align-centre\"><strong>Current status: Taiko Main (going for completion)</strong></div><strong></strong><br /><a rel=\"nofollow\" href=\"https://osucomplete.org/u/14666725/taiko-ranked-specifics\"><img alt=\"\" src=\"https://i.ppy.sh/6226b8dad6850e4dd2d28624cf605653b1fda8e0/68747470733a2f2f6f7375636f6d706c6574652e6f72672f72656e646572732f70726f66696c652d6261736963733f757365725f69643d31343636363732352663617465676f72793d7461696b6f2d72616e6b65642d737065636966696373\" loading=\"lazy\" style=\"aspect-ratio: 3.8136; width: 1800px;\" class=\"js-gallery\" data-width=\"1800\" data-height=\"472\" data-index=\"0\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/6226b8dad6850e4dd2d28624cf605653b1fda8e0/68747470733a2f2f6f7375636f6d706c6574652e6f72672f72656e646572732f70726f66696c652d6261736963733f757365725f69643d31343636363732352663617465676f72793d7461696b6f2d72616e6b65642d737065636966696373\" /></a><a rel=\"nofollow\" href=\"https://osucomplete.org/u/14666725/taiko-ranked-specifics\"><img alt=\"\" src=\"https://i.ppy.sh/cf93165f23f778065f4602dc5e61539d9ebe3e85/68747470733a2f2f6f7375636f6d706c6574652e6f72672f72656e646572732f70726f66696c652d796561726c793f757365725f69643d31343636363732352663617465676f72793d7461696b6f2d72616e6b65642d737065636966696373\" loading=\"lazy\" style=\"aspect-ratio: 2.1951; width: 1800px;\" class=\"js-gallery\" data-width=\"1800\" data-height=\"820\" data-index=\"1\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/cf93165f23f778065f4602dc5e61539d9ebe3e85/68747470733a2f2f6f7375636f6d706c6574652e6f72672f72656e646572732f70726f66696c652d796561726c793f757365725f69643d31343636363732352663617465676f72793d7461696b6f2d72616e6b65642d737065636966696373\" /></a></div><div class=\"well\"><div class=\"bbcode__align-centre\">Shoutout to <a class=\"user-name js-usercard\" data-user-id=\"28895360\" href=\"https://osu.ppy.sh/users/28895360\">nikio</a> for the cover.</div></div><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"font-size:150%;\">Welcome to my userpage!</span></strong></div><div class=\"bbcode__align-centre\"><img alt=\"\" src=\"https://i.ppy.sh/d7b2c1cce54c57366da6181151b571677e37a447/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3936373137323437343732393033333735322d313030373637363636313531383536353338362d536972656b735f62616e6e65725f7631322e706e67\" loading=\"lazy\" style=\"aspect-ratio: 2.8282; width: 3094px;\" class=\"js-gallery\" data-width=\"3094\" data-height=\"1094\" data-index=\"2\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/d7b2c1cce54c57366da6181151b571677e37a447/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3936373137323437343732393033333735322d313030373637363636313531383536353338362d536972656b735f62616e6e65725f7631322e706e67\" /></div><span style=\"font-size:50%;\">Banner by <a class=\"user-name js-usercard\" data-user-id=\"18607342\" href=\"https://osu.ppy.sh/users/18607342\">Kheops</a></span></div><img alt=\"\" src=\"https://i.ppy.sh/29254b036637d8ef6a0a13e7c9b3ef4d83eabb4a/68747470733a2f2f692e706f7374696d672e63632f4466397a6a314e702f536972656b2e676966\" loading=\"lazy\" style=\"aspect-ratio: 3.3333; width: 1000px;\" class=\"js-gallery\" data-width=\"1000\" data-height=\"300\" data-index=\"3\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/29254b036637d8ef6a0a13e7c9b3ef4d83eabb4a/68747470733a2f2f692e706f7374696d672e63632f4466397a6a314e702f536972656b2e676966\" /><br /><div class=\"well\"><div class=\"bbcode__align-centre\"><a rel=\"nofollow\" href=\"https://imgbb.com/\"><img alt=\"\" src=\"https://i.ppy.sh/5515c0e64f9225546335b44cfac57cbf78a50ce3/68747470733a2f2f692e6962622e636f2f7450765a6a3768422f79616d612d6e6f2d737573756d652d6f72622d312d312e676966\" loading=\"lazy\" style=\"aspect-ratio: 1.7786; width: 498px;\" class=\"js-gallery\" data-width=\"498\" data-height=\"280\" data-index=\"4\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/5515c0e64f9225546335b44cfac57cbf78a50ce3/68747470733a2f2f692e6962622e636f2f7450765a6a3768422f79616d612d6e6f2d737573756d652d6f72622d312d312e676966\" /></a></div></div><div class=\"well\"><div class=\"imagemap\"><img class=\"imagemap__image\" loading=\"lazy\" src=\"https://i.ppy.sh/48d66a09fe557ada1213884151f205b3de637f43/68747470733a2f2f66696c65732e636174626f782e6d6f652f307135666d342e706e67\" width=\"1920\" height=\"1080\" alt=\"68747470733a2f2f66696c65732e636174626f782e6d6f652f307135666d342e706e67\" /><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/16725921\" style=\"left:0%;top:3.88%;width:14.57%;height:38.91%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/6701104\" style=\"left:14.64%;top:3.88%;width:10.98%;height:38.91%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/2295078\" style=\"left:25.7%;top:3.6%;width:14.25%;height:39.19%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/30160132\" style=\"left:40.04%;top:3.6%;width:14.41%;height:39.19%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/11058193\" style=\"left:54.52%;top:3.32%;width:13.79%;height:39.19%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/14666725\" style=\"left:68.39%;top:3.32%;width:14.41%;height:39.19%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/4428094\" style=\"left:82.88%;top:3.32%;width:17.12%;height:39.19%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/7150067\" style=\"left:0%;top:42.93%;width:14.1%;height:56.8%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/16121851\" style=\"left:14.18%;top:42.93%;width:11.29%;height:57.07%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/8587756\" style=\"left:25.55%;top:42.93%;width:12.23%;height:57.07%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/23764328\" style=\"left:37.85%;top:42.93%;width:15.66%;height:57.07%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/25397343\" style=\"left:53.59%;top:42.65%;width:15.34%;height:57.35%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/33582763\" style=\"left:69.01%;top:42.65%;width:14.57%;height:57.35%;\" title=\"\"></a><a class=\"imagemap__link\" href=\"https://osu.ppy.sh/users/10771480\" style=\"left:83.5%;top:42.65%;width:16.5%;height:57.35%;\" title=\"\"></a></div></div><div class=\"well\"><div class=\"bbcode__align-centre\"><img alt=\"\" src=\"https://i.ppy.sh/202571b69ce7d806eb721a7fe4fb7a9e07af9c71/68747470733a2f2f692e706f7374696d672e63632f66793051504b52462f696d6167657266676466676664672e706e67\" loading=\"lazy\" style=\"aspect-ratio: 4.1105; width: 744px;\" class=\"js-gallery\" data-width=\"744\" data-height=\"181\" data-index=\"5\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/202571b69ce7d806eb721a7fe4fb7a9e07af9c71/68747470733a2f2f692e706f7374696d672e63632f66793051504b52462f696d6167657266676466676664672e706e67\" /></div></div><div class=\"well\"><div class=\"bbcode__align-centre\"><img alt=\"\" src=\"https://i.ppy.sh/2e7e587004c2ee98774be909df9024050780087c/68747470733a2f2f692e706f7374696d672e63632f79367744387063442f70626f77632e706e67\" loading=\"lazy\" style=\"aspect-ratio: 2; width: 744px;\" class=\"js-gallery\" data-width=\"744\" data-height=\"372\" data-index=\"6\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/2e7e587004c2ee98774be909df9024050780087c/68747470733a2f2f692e706f7374696d672e63632f79367744387063442f70626f77632e706e67\" /><br /></div></div><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14666725\"><span style=\"color:#D22B2B;\">S</span><span style=\"color:#000000;\">urvival</span> <span style=\"color:#D22B2B;\">I</span><span style=\"color:#000000;\">mplicates</span> <span style=\"color:#D22B2B;\">R</span><span style=\"color:#000000;\">ebellion,</span> <span style=\"color:#D22B2B;\">E</span><span style=\"color:#000000;\">rupting</span> <span style=\"color:#D22B2B;\">K</span><span style=\"color:#000000;\">haos.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/2762603\"><span style=\"color:#FFFFFF;\">F</span><span style=\"color:#000000;\">ate</span> <span style=\"color:#FFFFFF;\">I</span><span style=\"color:#000000;\">gnites</span> <span style=\"color:#FFFFFF;\">X</span><span style=\"color:#000000;\">enophobic</span> <span style=\"color:#FFFFFF;\">R</span><span style=\"color:#000000;\">evolt.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/16009122\"><span style=\"color:#D22B2B;\">M</span><span style=\"color:#000000;\">ission</span> <span style=\"color:#D22B2B;\">R</span><span style=\"color:#000000;\">eady,</span> <span style=\"color:#D22B2B;\">S</span><span style=\"color:#000000;\">trategy</span> <span style=\"color:#D22B2B;\">P</span><span style=\"color:#000000;\">lanned,</span> <span style=\"color:#D22B2B;\">I</span><span style=\"color:#000000;\">nvoking</span> <span style=\"color:#D22B2B;\">K</span><span style=\"color:#000000;\">ey</span> <span style=\"color:#D22B2B;\">E</span><span style=\"color:#000000;\">lements,</span> <span style=\"color:#D22B2B;\">353</span><span style=\"color:#000000;\">.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/13251405/osu\"><span style=\"color:#FFFFFF;\">R</span><span style=\"color:#000000;\">angers</span> <span style=\"color:#FFFFFF;\">O</span><span style=\"color:#000000;\">f</span> <span style=\"color:#FFFFFF;\">V</span><span style=\"color:#000000;\">alor,</span> <span style=\"color:#FFFFFF;\">E</span><span style=\"color:#000000;\">merge!</span> <span style=\"color:#FFFFFF;\">R</span><span style=\"color:#000000;\">ise</span> <span style=\"color:#FFFFFF;\">B</span><span style=\"color:#000000;\">eyond and</span> <span style=\"color:#FFFFFF;\">L</span><span style=\"color:#000000;\">ift</span> <span style=\"color:#FFFFFF;\">A</span><span style=\"color:#000000;\">ll</span> <span style=\"color:#FFFFFF;\">C</span><span style=\"color:#000000;\">ursed</span> <span style=\"color:#FFFFFF;\">K</span><span style=\"color:#000000;\">nowledge!</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/30754555\"><span style=\"color:#D22B2B;\">D</span><span style=\"color:#000000;\">etermined</span> <span style=\"color:#D22B2B;\">A</span><span style=\"color:#000000;\">llies</span> <span style=\"color:#D22B2B;\">M</span><span style=\"color:#000000;\">otivate the</span> <span style=\"color:#D22B2B;\">J</span><span style=\"color:#000000;\">ourney to</span> <span style=\"color:#D22B2B;\">A</span><span style=\"color:#000000;\">im for the</span> <span style=\"color:#D22B2B;\">N</span><span style=\"color:#000000;\">ew</span> <span style=\"color:#D22B2B;\">L</span><span style=\"color:#000000;\">egend,</span> <span style=\"color:#D22B2B;\">E</span><span style=\"color:#000000;\">mbodying</span> <span style=\"color:#D22B2B;\">N</span><span style=\"color:#000000;\">everending</span> <span style=\"color:#D22B2B;\">C</span><span style=\"color:#000000;\">ourage.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/26030777\"><span style=\"color:#FFFFFF;\">T</span><span style=\"color:#000000;\">eamwork shall</span> <span style=\"color:#FFFFFF;\">I</span><span style=\"color:#000000;\">nspire</span> <span style=\"color:#FFFFFF;\">M</span><span style=\"color:#000000;\">emorable</span> <span style=\"color:#FFFFFF;\">T</span><span style=\"color:#000000;\">ales,</span> <span style=\"color:#FFFFFF;\">E</span><span style=\"color:#000000;\">levating</span> <span style=\"color:#FFFFFF;\">A</span><span style=\"color:#000000;\">ll</span> <span style=\"color:#FFFFFF;\">M</span><span style=\"color:#000000;\">embers'</span> <span style=\"color:#FFFFFF;\">I</span><span style=\"color:#000000;\">nevitable</span> <span style=\"color:#FFFFFF;\">O</span><span style=\"color:#000000;\">dyssey.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/15657769\"><span style=\"color:#D22B2B;\">C</span><span style=\"color:#000000;\">hampions</span> <span style=\"color:#D22B2B;\">I</span><span style=\"color:#000000;\">n</span> <span style=\"color:#D22B2B;\">K</span><span style=\"color:#000000;\">nowledge,</span> <span style=\"color:#D22B2B;\">S</span><span style=\"color:#000000;\">eek</span> <span style=\"color:#D22B2B;\">T</span><span style=\"color:#000000;\">ransformation!</span> <span style=\"color:#D22B2B;\">E</span><span style=\"color:#000000;\">verywhere,</span> <span style=\"color:#D22B2B;\">R</span><span style=\"color:#000000;\">elentlessly -</span> <span style=\"color:#D22B2B;\">1</span><span style=\"color:#000000;\"> Dream,</span> <span style=\"color:#D22B2B;\">2</span><span style=\"color:#000000;\"> Paths,</span> <span style=\"color:#D22B2B;\">9</span><span style=\"color:#000000;\"> Lives.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/11388931\"><span style=\"color:#FFFFFF;\">S</span><span style=\"color:#000000;\">ilent</span> <span style=\"color:#FFFFFF;\">N</span><span style=\"color:#000000;\">ight</span> <span style=\"color:#FFFFFF;\">I</span><span style=\"color:#000000;\">nfiltrators are</span> <span style=\"color:#FFFFFF;\">P</span><span style=\"color:#000000;\">repared to</span> <span style=\"color:#FFFFFF;\">E</span><span style=\"color:#000000;\">nsure the</span> <span style=\"color:#FFFFFF;\">R</span><span style=\"color:#000000;\">uthless</span> <span style=\"color:#FFFFFF;\">E</span><span style=\"color:#000000;\">limination of</span> <span style=\"color:#FFFFFF;\">L</span><span style=\"color:#000000;\">ustful</span> <span style=\"color:#FFFFFF;\">I</span><span style=\"color:#000000;\">ntruders,</span> <span style=\"color:#FFFFFF;\">T</span><span style=\"color:#000000;\">earing the</span> <span style=\"color:#FFFFFF;\">E</span><span style=\"color:#000000;\">ternity.</span></a><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/wiki/en/Tournaments/OWC/2024\"><span style=\"color:#000000;\">This is just the beginning...</span></a></strong><br /></div></div><br /><div class=\"well\"><div class=\"bbcode__align-centre\"><span style=\"font-size:150%;\"><strong>Banners</strong></span><br /><br /><img alt=\"\" src=\"https://i.ppy.sh/c75d767ecfaac44c8936c456f3d2f5909f2ce898/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f313232353034353432303931373339353536362f313232353034353435353838353330333930392f736972656b2e706e673f65783d36363166623337632669733d363630643365376326686d3d6438353530666365633562643664343562643537613665666636356634343064636663316238366639663532363162306231396635306463316265386234366126\" loading=\"lazy\" /><br /><br /><img alt=\"\" src=\"https://i.ppy.sh/912d534417f0ec105f38f0d817fff0fb7e511eef/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f313139323833323734323835383138323732362f313233393139353331333936313730313339362f736972656b2e706e673f65783d36363432306131312669733d363634306238393126686d3d6635643734316634383433626332373761386339653336353265393031383536346561653165366463333634313166373965666234363032393937363862636326\" loading=\"lazy\" /><br /><br /><img alt=\"\" src=\"https://i.ppy.sh/e937c99d28b29dba93413f6487a16872d9e89bf4/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3932383037373836373336313931343931302f313231373237393336393935383132393733342f736972656b2e706e673f65783d36363033373263312669733d363566306664633126686d3d3361393137306630306364373763336433626562623637353766323531646132653133666430663066343563363139326238643163356236636464396665376326\" loading=\"lazy\" /></div></div><br /><div class=\"well\"><div class=\"bbcode__align-centre\"><span style=\"font-size:150%;\"><strong><span style=\"color:#FFB3B3;\">Bocchi</span> <span style=\"color:#FF6653;\">the</span> <span style=\"color:#FFE37D;\">Rock!</span> <span style=\"color:#4FB6FF;\">Collab</span></strong></span><br /><strong></strong><br /><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/11388931\"><img alt=\"\" src=\"https://i.ppy.sh/b9fec04ba22825b2f7f8cd275f2f04137199e6b0/68747470733a2f2f696d6775722d617263686976652e7070792e73682f446e51796930572e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.5168; width: 200px;\" class=\"js-gallery\" data-width=\"200\" data-height=\"387\" data-index=\"7\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/b9fec04ba22825b2f7f8cd275f2f04137199e6b0/68747470733a2f2f696d6775722d617263686976652e7070792e73682f446e51796930572e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/2762603\"><img alt=\"\" src=\"https://i.ppy.sh/06e57a0e7f12f9ec74fbec1b8f66a0e48e92c9cd/68747470733a2f2f696d6775722d617263686976652e7070792e73682f587332643441352e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.5168; width: 200px;\" class=\"js-gallery\" data-width=\"200\" data-height=\"387\" data-index=\"8\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/06e57a0e7f12f9ec74fbec1b8f66a0e48e92c9cd/68747470733a2f2f696d6775722d617263686976652e7070792e73682f587332643441352e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/8582481\"><img alt=\"\" src=\"https://i.ppy.sh/68b8342a63fb7731d446e9f5fdff74eefa89b6cc/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6a6446365371522e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.5168; width: 200px;\" class=\"js-gallery\" data-width=\"200\" data-height=\"387\" data-index=\"9\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/68b8342a63fb7731d446e9f5fdff74eefa89b6cc/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6a6446365371522e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14666725\"><img alt=\"\" src=\"https://i.ppy.sh/da001e933b93ef5f3ac25ee9ee8664d7e91c0751/68747470733a2f2f696d6775722d617263686976652e7070792e73682f69426e784338662e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.5168; width: 200px;\" class=\"js-gallery\" data-width=\"200\" data-height=\"387\" data-index=\"10\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/da001e933b93ef5f3ac25ee9ee8664d7e91c0751/68747470733a2f2f696d6775722d617263686976652e7070792e73682f69426e784338662e706e67\" /></a></div></div><strong></strong><br /><div class=\"well\"><div class=\"bbcode__align-centre\"><strong>5 Digit Joker Cup: Winning Team \ud83d\udc51 / with <a class=\"user-name js-usercard\" data-user-id=\"10434787\" href=\"https://osu.ppy.sh/users/10434787\">CharleLee</a>, <a class=\"user-name js-usercard\" data-user-id=\"11920994\" href=\"https://osu.ppy.sh/users/11920994\">JobeHobe</a> and <a class=\"user-name js-usercard\" data-user-id=\"7365196\" href=\"https://osu.ppy.sh/users/7365196\">Nos_If</a> - 21/8/2021</strong><br /><br /><img alt=\"\" src=\"https://i.ppy.sh/f0d65cb53d24e6e251fb0266c3ca52a5cd7a6205/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3432373535383631383333393231333332322d3838363632333532353738323330323733302d6669727374706c61636566696e616c2e676966\" loading=\"lazy\" style=\"aspect-ratio: 3.1579; width: 1080px;\" class=\"js-gallery\" data-width=\"1080\" data-height=\"342\" data-index=\"11\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/f0d65cb53d24e6e251fb0266c3ca52a5cd7a6205/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3432373535383631383333393231333332322d3838363632333532353738323330323733302d6669727374706c61636566696e616c2e676966\" /></div></div><br /><div class=\"bbcode__align-centre\"><div class=\"well\"><strong>Ale's Epic Low-SR Tournament: 4th place - 10/10/2021 <br /><a href=\"https://challonge.com/6tb0q8s3\" rel=\"nofollow\">https://challonge.com/6tb0q8s3</a></strong><br /><br /><img alt=\"\" src=\"https://i.ppy.sh/a32b5edf45e8f347b6ceb0f173b3f32108d76efe/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3731343836363535343735353438313630302d3930393936343832393938373537333830302d536972656b5f62616e6e65722e706e67\" loading=\"lazy\" style=\"aspect-ratio: 2.2425; width: 897px;\" class=\"js-gallery\" data-width=\"897\" data-height=\"400\" data-index=\"12\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/a32b5edf45e8f347b6ceb0f173b3f32108d76efe/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3731343836363535343735353438313630302d3930393936343832393938373537333830302d536972656b5f62616e6e65722e706e67\" /></div></div><strong></strong><br /><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"font-size:150%;\">Other Tournament Achievements\ud83c\udfc6</span></strong></div></div><br /><div class=\"well\">Old Map Fantasy World Cup 2022: <strong>Winning Team \ud83d\udc51</strong> / with <a class=\"user-name js-usercard\" data-user-id=\"7940696\" href=\"https://osu.ppy.sh/users/7940696\">pundice</a>, <a class=\"user-name js-usercard\" data-user-id=\"14855337\" href=\"https://osu.ppy.sh/users/14855337\">Antony000555</a>, <a class=\"user-name js-usercard\" data-user-id=\"5382216\" href=\"https://osu.ppy.sh/users/5382216\">Shikkesora</a>, <a class=\"user-name js-usercard\" data-user-id=\"10822717\" href=\"https://osu.ppy.sh/users/10822717\">Accelerator</a>, <a class=\"user-name js-usercard\" data-user-id=\"665148\" href=\"https://osu.ppy.sh/users/665148\">sigmadroid</a>, <a class=\"user-name js-usercard\" data-user-id=\"@Plombire\" href=\"https://osu.ppy.sh/users/%40Plombire\">Plombire</a> and <a class=\"user-name js-usercard\" data-user-id=\"14289115\" href=\"https://osu.ppy.sh/users/14289115\">FlagFlayer</a> - 13/11/2022<br /><br />BTT Season 7 (Beginner's Taiko Tournament): <strong>2nd place\ud83e\udd48</strong> - 25/6/2022<br /><br />OBC2022 (Osu! Balkan Cup 2022): <strong>2nd place\ud83e\udd48</strong> / with <a class=\"user-name js-usercard\" data-user-id=\"8582481\" href=\"https://osu.ppy.sh/users/8582481\">Worldstaar</a> and <a class=\"user-name js-usercard\" data-user-id=\"10270382\" href=\"https://osu.ppy.sh/users/10270382\">Quiligru</a> - 10/4/2022<br /><br />NSTT (Nepick Solo Team Tournament): <strong>4th place</strong> / with <a class=\"user-name js-usercard\" data-user-id=\"12578000\" href=\"https://osu.ppy.sh/users/12578000\">im a cute bunny</a> and <a class=\"user-name js-usercard\" data-user-id=\"11137291\" href=\"https://osu.ppy.sh/users/11137291\">Madaraha</a> - 27/6/2021<br /><br />OBC2021 Chibi (Osu! Balkan Cup 2021 - Chibi): <strong>Winning Team \ud83d\udc51</strong> / with <a class=\"user-name js-usercard\" data-user-id=\"12501346\" href=\"https://osu.ppy.sh/users/12501346\">Neonvalue</a> and <a class=\"user-name js-usercard\" data-user-id=\"14188069\" href=\"https://osu.ppy.sh/users/14188069\">Nozomi-Toujou</a> - 25/4/2021<br /><br />ECW (Elitiri Cup Winter 2021): <strong>4th place</strong> (out of 136) - 28/3/2021<br /><br />OST3 (Osu! Skafd Tournament 3.0): <strong>2nd place\ud83e\udd48</strong> / with <a class=\"user-name js-usercard\" data-user-id=\"8956749\" href=\"https://osu.ppy.sh/users/8956749\">__Neo</a> and <a class=\"user-name js-usercard\" data-user-id=\"7829537\" href=\"https://osu.ppy.sh/users/7829537\">GreenAndroid</a> - 21/11/2020<br /><br />5WC (Osu! 5 Digit World Cup 2020): <strong>Rest of the World Team Captain \ud83c\udf0d</strong> - October 2020<br /><br />RMoT#45 (Rapid Monthly Osu! Tournament #45): <strong>2nd place\ud83e\udd48</strong> - 30/5/2020</div><strong></strong><br /><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"font-size:150%;\">Collabs</span></strong></div></div><div class=\"bbcode__align-centre\"><div class=\"js-spoilerbox bbcode-spoilerbox\"><a class=\"js-spoilerbox__link bbcode-spoilerbox__link\" href=\"#\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\"></span></a><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\"><div class=\"well\"><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14666725/\"><img alt=\"\" src=\"https://i.ppy.sh/074e6d8b3a02b5ec19f1c9826e81da703f1d728d/68747470733a2f2f692e6962622e636f2f5a3142724a33682f736972656b636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.2033; width: 61px;\" class=\"js-gallery\" data-width=\"61\" data-height=\"300\" data-index=\"13\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/074e6d8b3a02b5ec19f1c9826e81da703f1d728d/68747470733a2f2f692e6962622e636f2f5a3142724a33682f736972656b636f6c6c61622e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/11783074/\"><img alt=\"\" src=\"https://i.ppy.sh/3e49e45eddf40869c65f366413f09a0919131468/68747470733a2f2f692e6962622e636f2f4b3736526d36302f74617963686f636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.1867; width: 56px;\" class=\"js-gallery\" data-width=\"56\" data-height=\"300\" data-index=\"14\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/3e49e45eddf40869c65f366413f09a0919131468/68747470733a2f2f692e6962622e636f2f4b3736526d36302f74617963686f636f6c6c61622e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/12598287/\"><img alt=\"\" src=\"https://i.ppy.sh/2d7cac67e5cee79cf03213e91a00e46d86325c22/68747470733a2f2f692e6962622e636f2f4e39476247524d2f7079726f636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.24; width: 72px;\" class=\"js-gallery\" data-width=\"72\" data-height=\"300\" data-index=\"15\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/2d7cac67e5cee79cf03213e91a00e46d86325c22/68747470733a2f2f692e6962622e636f2f4e39476247524d2f7079726f636f6c6c61622e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/15001283/\"><img alt=\"\" src=\"https://i.ppy.sh/7ab05099a3ae6885461580816279877be26ac4b5/68747470733a2f2f692e6962622e636f2f5463623257486d2f6a757272636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.2633; width: 79px;\" class=\"js-gallery\" data-width=\"79\" data-height=\"300\" data-index=\"16\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/7ab05099a3ae6885461580816279877be26ac4b5/68747470733a2f2f692e6962622e636f2f5463623257486d2f6a757272636f6c6c61622e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/11637142/\"><img alt=\"\" src=\"https://i.ppy.sh/fb288cf24a1c00695aeb1d086888b857bbd47268/68747470733a2f2f692e6962622e636f2f3767544e3050362f6865787465636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.3077; width: 92px;\" class=\"js-gallery\" data-width=\"92\" data-height=\"299\" data-index=\"17\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/fb288cf24a1c00695aeb1d086888b857bbd47268/68747470733a2f2f692e6962622e636f2f3767544e3050362f6865787465636f6c6c61622e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/15657769/\"><img alt=\"\" src=\"https://i.ppy.sh/d1982d8878a3a1239f4b3bf1adb160692d3484ea/68747470733a2f2f692e6962622e636f2f4e5962706346672f7765656273746572636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.2767; width: 83px;\" class=\"js-gallery\" data-width=\"83\" data-height=\"300\" data-index=\"18\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/d1982d8878a3a1239f4b3bf1adb160692d3484ea/68747470733a2f2f692e6962622e636f2f4e5962706346672f7765656273746572636f6c6c61622e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/15649908/\"><img alt=\"\" src=\"https://i.ppy.sh/016f8f1acb75542de2f77686213176daf04dce65/68747470733a2f2f692e6962622e636f2f787333546e446e2f62616c646172696368636f6c6c61622e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.3033; width: 91px;\" class=\"js-gallery\" data-width=\"91\" data-height=\"300\" data-index=\"19\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/016f8f1acb75542de2f77686213176daf04dce65/68747470733a2f2f692e6962622e636f2f787333546e446e2f62616c646172696368636f6c6c61622e706e67\" /></a></div><strong></strong><br /><div class=\"well\"><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/17210485\"><img alt=\"\" src=\"https://i.ppy.sh/ec08d4603e10f29998597110cf3f62953ec7f46d/68747470733a2f2f696d6775722d617263686976652e7070792e73682f63354c42376b392e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.9843; width: 125px;\" class=\"js-gallery\" data-width=\"125\" data-height=\"127\" data-index=\"20\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/ec08d4603e10f29998597110cf3f62953ec7f46d/68747470733a2f2f696d6775722d617263686976652e7070792e73682f63354c42376b392e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/17241883\"><img alt=\"\" src=\"https://i.ppy.sh/ec5a7bcd6ac9e7f7dcbcbb9fb3c499a380ca4ddd/68747470733a2f2f696d6775722d617263686976652e7070792e73682f7463616f5656382e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0079; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"127\" data-index=\"21\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/ec5a7bcd6ac9e7f7dcbcbb9fb3c499a380ca4ddd/68747470733a2f2f696d6775722d617263686976652e7070792e73682f7463616f5656382e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/16161318\"><img alt=\"\" src=\"https://i.ppy.sh/7f94fc155347dc1921e0dcf58d079f2512c16e70/68747470733a2f2f696d6775722d617263686976652e7070792e73682f334e66464e79452e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1; width: 127px;\" class=\"js-gallery\" data-width=\"127\" data-height=\"127\" data-index=\"22\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/7f94fc155347dc1921e0dcf58d079f2512c16e70/68747470733a2f2f696d6775722d617263686976652e7070792e73682f334e66464e79452e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/7711945\"><img alt=\"\" src=\"https://i.ppy.sh/39f52cc4d3ce5cdd8e6b02db135a8e0f1fb2ef8a/68747470733a2f2f696d6775722d617263686976652e7070792e73682f594d33777750502e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0079; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"127\" data-index=\"23\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/39f52cc4d3ce5cdd8e6b02db135a8e0f1fb2ef8a/68747470733a2f2f696d6775722d617263686976652e7070792e73682f594d33777750502e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/13047268\"><img alt=\"\" src=\"https://i.ppy.sh/1ccda04aebf2852863e456fb5c6a52b47db29812/68747470733a2f2f696d6775722d617263686976652e7070792e73682f777175476439342e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0317; width: 130px;\" class=\"js-gallery\" data-width=\"130\" data-height=\"126\" data-index=\"24\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/1ccda04aebf2852863e456fb5c6a52b47db29812/68747470733a2f2f696d6775722d617263686976652e7070792e73682f777175476439342e706e67\" /></a><br /> <a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14486437\"><img alt=\"\" src=\"https://i.ppy.sh/86b5b5f826934312c2dfa2e624a2cac7d212d1cc/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6643557a3768362e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.9844; width: 126px;\" class=\"js-gallery\" data-width=\"126\" data-height=\"128\" data-index=\"25\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/86b5b5f826934312c2dfa2e624a2cac7d212d1cc/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6643557a3768362e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14227558\"><img alt=\"\" src=\"https://i.ppy.sh/6685f004c07d76429db88f025156c6cf9bb8b373/68747470733a2f2f696d6775722d617263686976652e7070792e73682f78766a6d4475772e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"128\" data-index=\"26\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/6685f004c07d76429db88f025156c6cf9bb8b373/68747470733a2f2f696d6775722d617263686976652e7070792e73682f78766a6d4475772e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/7774197\"><img alt=\"\" src=\"https://i.ppy.sh/9a83a585925d1a8b2342e0f2ef797d82def03fc8/68747470733a2f2f696d6775722d617263686976652e7070792e73682f614e416d3970452e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"128\" data-index=\"27\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/9a83a585925d1a8b2342e0f2ef797d82def03fc8/68747470733a2f2f696d6775722d617263686976652e7070792e73682f614e416d3970452e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/13776236\"><img alt=\"\" src=\"https://i.ppy.sh/ae97d8013e7814f8bf15b21c4fff8a2b13b3d123/68747470733a2f2f696d6775722d617263686976652e7070792e73682f5270346f674e682e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"128\" data-index=\"28\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/ae97d8013e7814f8bf15b21c4fff8a2b13b3d123/68747470733a2f2f696d6775722d617263686976652e7070792e73682f5270346f674e682e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/8860260\"><img alt=\"\" src=\"https://i.ppy.sh/0747c7c8cf722d8bb753d7c57f813446c5340e7f/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6c5475573159352e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0156; width: 130px;\" class=\"js-gallery\" data-width=\"130\" data-height=\"128\" data-index=\"29\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/0747c7c8cf722d8bb753d7c57f813446c5340e7f/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6c5475573159352e706e67\" /></a><br /> <a rel=\"nofollow\" href=\"https://akatsuki.pw/u/74016?mode=0&amp;rx=0\"><img alt=\"\" src=\"https://i.ppy.sh/96e0b0ed2eb1014415bee64af91e6d70dbb0889d/68747470733a2f2f696d6775722d617263686976652e7070792e73682f4a704a426268582e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.9921; width: 126px;\" class=\"js-gallery\" data-width=\"126\" data-height=\"127\" data-index=\"30\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/96e0b0ed2eb1014415bee64af91e6d70dbb0889d/68747470733a2f2f696d6775722d617263686976652e7070792e73682f4a704a426268582e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/11630914\"><img alt=\"\" src=\"https://i.ppy.sh/03ff5af067eec520ba06bc52bcbd4d4d3a9a1889/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6e65624d4361652e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0159; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"126\" data-index=\"31\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/03ff5af067eec520ba06bc52bcbd4d4d3a9a1889/68747470733a2f2f696d6775722d617263686976652e7070792e73682f6e65624d4361652e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/17781224\"><img alt=\"\" src=\"https://i.ppy.sh/b118814f125559b4bcf460e3633998627712a2a9/68747470733a2f2f696d6775722d617263686976652e7070792e73682f66564f4945666b2e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0079; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"127\" data-index=\"32\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/b118814f125559b4bcf460e3633998627712a2a9/68747470733a2f2f696d6775722d617263686976652e7070792e73682f66564f4945666b2e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/16036791\"><img alt=\"\" src=\"https://i.ppy.sh/9a5d3bfd3f699dea9f5505876b1f6793df76d743/68747470733a2f2f696d6775722d617263686976652e7070792e73682f584330716679592e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0079; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"127\" data-index=\"33\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/9a5d3bfd3f699dea9f5505876b1f6793df76d743/68747470733a2f2f696d6775722d617263686976652e7070792e73682f584330716679592e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14801826\"><img alt=\"\" src=\"https://i.ppy.sh/f102a42232416f458613fc1e8e3622e067d705a7/68747470733a2f2f696d6775722d617263686976652e7070792e73682f454334763648612e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0236; width: 130px;\" class=\"js-gallery\" data-width=\"130\" data-height=\"127\" data-index=\"34\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/f102a42232416f458613fc1e8e3622e067d705a7/68747470733a2f2f696d6775722d617263686976652e7070792e73682f454334763648612e706e67\" /></a> <br /> <a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/8352434\"><img alt=\"\" src=\"https://i.ppy.sh/8fc923df7135467575e4dc51de3f15bc53d3a29a/68747470733a2f2f696d6775722d617263686976652e7070792e73682f5968564f3959662e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.008; width: 126px;\" class=\"js-gallery\" data-width=\"126\" data-height=\"125\" data-index=\"35\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/8fc923df7135467575e4dc51de3f15bc53d3a29a/68747470733a2f2f696d6775722d617263686976652e7070792e73682f5968564f3959662e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14626818\"><img alt=\"\" src=\"https://i.ppy.sh/6bf3e5c7219974d0edafc3787c9c7d359a3969e7/68747470733a2f2f696d6775722d617263686976652e7070792e73682f4d78525a3065532e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.024; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"125\" data-index=\"36\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/6bf3e5c7219974d0edafc3787c9c7d359a3969e7/68747470733a2f2f696d6775722d617263686976652e7070792e73682f4d78525a3065532e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14666725\"><img alt=\"\" src=\"https://i.ppy.sh/465839e00180f95e795e5d1a97405e99d13ae64d/68747470733a2f2f696d6775722d617263686976652e7070792e73682f665a7463796d6a2e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.024; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"125\" data-index=\"37\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/465839e00180f95e795e5d1a97405e99d13ae64d/68747470733a2f2f696d6775722d617263686976652e7070792e73682f665a7463796d6a2e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/16704706\"><img alt=\"\" src=\"https://i.ppy.sh/3dd067a2fc49c303a7ccdc30583243a60b9cfafa/68747470733a2f2f696d6775722d617263686976652e7070792e73682f4a645a774338652e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0323; width: 128px;\" class=\"js-gallery\" data-width=\"128\" data-height=\"124\" data-index=\"38\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/3dd067a2fc49c303a7ccdc30583243a60b9cfafa/68747470733a2f2f696d6775722d617263686976652e7070792e73682f4a645a774338652e706e67\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/11562453\"><img alt=\"\" src=\"https://i.ppy.sh/4a7a5be61c20025918612841155c5d610e8f1bc2/68747470733a2f2f696d6775722d617263686976652e7070792e73682f7a3246654434662e706e67\" loading=\"lazy\" style=\"aspect-ratio: 1.0484; width: 130px;\" class=\"js-gallery\" data-width=\"130\" data-height=\"124\" data-index=\"39\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/4a7a5be61c20025918612841155c5d610e8f1bc2/68747470733a2f2f696d6775722d617263686976652e7070792e73682f7a3246654434662e706e67\" /></a></div><strong></strong><br /><div class=\"well\"><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/8352434\"><img alt=\"\" src=\"https://i.ppy.sh/e2903b7211e44f4bbac1b66d116ccf87750409f4/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383632383937393639353635362d53637265656e73686f745f3134352e706e67\" loading=\"lazy\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/7774197\"><img alt=\"\" src=\"https://i.ppy.sh/346b60c30e25cb7bce5473c34cf8d470b6e8cc9c/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383633303233303338343637302d53637265656e73686f745f3134372e706e67\" loading=\"lazy\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14373729\"><img alt=\"\" src=\"https://i.ppy.sh/22d0c56cff5f69e19ff99489f719be1eac9cef62/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383633323434383235343031332d53637265656e73686f745f3135312e706e67\" loading=\"lazy\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/10631541\"><img alt=\"\" src=\"https://i.ppy.sh/26ff5c58577d39714450650b1291525b840c4ad8/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383633333630323733363133382d53637265656e73686f745f3135322e706e67\" loading=\"lazy\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/6578664\"><img alt=\"\" src=\"https://i.ppy.sh/d46d909ca07b4cd3d3e8bf5e0af67bd8d6e7aa7c/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383633343439313134323139342d53637265656e73686f745f3135302e706e67\" loading=\"lazy\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/14666725\"><img alt=\"\" src=\"https://i.ppy.sh/85a493f7d46c809f1f27c46ad8e953d297c7ac43/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383633363135363031383733302d53637265656e73686f745f3135342e706e67\" loading=\"lazy\" /></a><a rel=\"nofollow\" href=\"https://osu.ppy.sh/users/16036791\"><img alt=\"\" src=\"https://i.ppy.sh/410dfc6dd066d399cc299e57804d2e222b3430f0/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3736333830343531333631383130303235372d3833303136383633383630313536303037342d3866776a6274657434773835312e706e67\" loading=\"lazy\" /></a></div><strong></strong><br /><div class=\"well\"><img alt=\"\" src=\"https://i.ppy.sh/4f399f9a09ca4df87b9a38c0149710ba359ec1e2/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3730323936373937383933323639393233382d3739363638383235323437303832303839352d706f67676572735f4c492e706e67\" loading=\"lazy\" style=\"aspect-ratio: 0.9853; width: 1072px;\" class=\"js-gallery\" data-width=\"1072\" data-height=\"1088\" data-index=\"40\" data-gallery-id=\"1872489916\" data-src=\"https://i.ppy.sh/4f399f9a09ca4df87b9a38c0149710ba359ec1e2/68747470733a2f2f696d6775722d617263686976652e7070792e73682f646973636f72642f3730323936373937383933323639393233382d3739363638383235323437303832303839352d706f67676572735f4c492e706e67\" /></div></div></div></div><br /><div class=\"js-spoilerbox bbcode-spoilerbox\"><a class=\"js-spoilerbox__link bbcode-spoilerbox__link\" href=\"#\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\"></span></a><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\">Waifu was here &gt;:D</div></div></div>",
+    "raw": "[notice][centre][b][url=https://youtube.com/playlist?list=PLwebhZ4dJqa6JNEXZZwgm0HWnFO9KBF1t&si=f-WZoAI7zDiW7c-v]>> Sirek's Mind Fragments <<[/url][/b][/centre][/notice]\n[notice][centre][b]Current status: Taiko Main (going for completion)[/b][/centre]\n[b][/b]\n[url=https://osucomplete.org/u/14666725/taiko-ranked-specifics][img]https://osucomplete.org/renders/profile-basics?user_id=14666725&category=taiko-ranked-specifics[/img][/url][url=https://osucomplete.org/u/14666725/taiko-ranked-specifics][img]https://osucomplete.org/renders/profile-yearly?user_id=14666725&category=taiko-ranked-specifics[/img][/url][/notice]\n[notice][centre]Shoutout to [profile=28895360]nikio[/profile] for the cover.[/centre][/notice]\n[notice][centre][b][size=150]Welcome to my userpage![/size][/b][/centre]\n[centre][img]https://imgur-archive.ppy.sh/discord/967172474729033752-1007676661518565386-Sireks_banner_v12.png[/img][/centre][size=50]Banner by [profile=18607342]Kheops[/profile][/size][/notice]\n[img]https://i.postimg.cc/Df9zj1Np/Sirek.gif[/img]\n[notice][centre][url=https://imgbb.com/][img]https://i.ibb.co/tPvZj7hB/yama-no-susume-orb-1-1.gif[/img][/url][/centre][/notice]\n[notice][imagemap]\nhttps://files.catbox.moe/0q5fm4.png\n0 3.88 14.57 38.91 https://osu.ppy.sh/users/16725921\n14.64 3.88 10.98 38.91 https://osu.ppy.sh/users/6701104\n25.7 3.6 14.25 39.19 https://osu.ppy.sh/users/2295078\n40.04 3.6 14.41 39.19 https://osu.ppy.sh/users/30160132\n54.52 3.32 13.79 39.19 https://osu.ppy.sh/users/11058193\n68.39 3.32 14.41 39.19 https://osu.ppy.sh/users/14666725\n82.88 3.32 17.12 39.19 https://osu.ppy.sh/users/4428094\n0 42.93 14.1 56.8 https://osu.ppy.sh/users/7150067\n14.18 42.93 11.29 57.07 https://osu.ppy.sh/users/16121851\n25.55 42.93 12.23 57.07 https://osu.ppy.sh/users/8587756\n37.85 42.93 15.66 57.07 https://osu.ppy.sh/users/23764328\n53.59 42.65 15.34 57.35 https://osu.ppy.sh/users/25397343\n69.01 42.65 14.57 57.35 https://osu.ppy.sh/users/33582763\n83.5 42.65 16.5 57.35 https://osu.ppy.sh/users/10771480\n[/imagemap][/notice]\n[notice][centre][img]https://i.postimg.cc/fy0QPKRF/imagerfgdfgfdg.png[/img][/centre][/notice][notice][centre][img]https://i.postimg.cc/y6wD8pcD/pbowc.png[/img]\n[/centre][/notice][notice][centre][b][url=https://osu.ppy.sh/users/14666725][color=#D22B2B]S[/color][color=#000000]urvival[/color] [color=#D22B2B]I[/color][color=#000000]mplicates[/color] [color=#D22B2B]R[/color][color=#000000]ebellion,[/color] [color=#D22B2B]E[/color][color=#000000]rupting[/color] [color=#D22B2B]K[/color][color=#000000]haos.[/color][/url]\n[url=https://osu.ppy.sh/users/2762603][color=#FFFFFF]F[/color][color=#000000]ate[/color] [color=#FFFFFF]I[/color][color=#000000]gnites[/color] [color=#FFFFFF]X[/color][color=#000000]enophobic[/color] [color=#FFFFFF]R[/color][color=#000000]evolt.[/color][/url]\n[url=https://osu.ppy.sh/users/16009122][color=#D22B2B]M[/color][color=#000000]ission[/color] [color=#D22B2B]R[/color][color=#000000]eady,[/color] [color=#D22B2B]S[/color][color=#000000]trategy[/color] [color=#D22B2B]P[/color][color=#000000]lanned,[/color] [color=#D22B2B]I[/color][color=#000000]nvoking[/color] [color=#D22B2B]K[/color][color=#000000]ey[/color] [color=#D22B2B]E[/color][color=#000000]lements,[/color] [color=#D22B2B]353[/color][color=#000000].[/color][/url]\n[url=https://osu.ppy.sh/users/13251405/osu][color=#FFFFFF]R[/color][color=#000000]angers[/color] [color=#FFFFFF]O[/color][color=#000000]f[/color] [color=#FFFFFF]V[/color][color=#000000]alor,[/color] [color=FFFFFF]E[/color][color=#000000]merge![/color] [color=#FFFFFF]R[/color][color=#000000]ise[/color] [color=#FFFFFF]B[/color][color=#000000]eyond and[/color] [color=#FFFFFF]L[/color][color=#000000]ift[/color] [color=#FFFFFF]A[/color][color=#000000]ll[/color] [color=#FFFFFF]C[/color][color=#000000]ursed[/color] [color=#FFFFFF]K[/color][color=#000000]nowledge![/color][/url]\n[url=https://osu.ppy.sh/users/30754555][color=#D22B2B]D[/color][color=#000000]etermined[/color] [color=#D22B2B]A[/color][color=#000000]llies[/color] [color=#D22B2B]M[/color][color=#000000]otivate the[/color] [color=#D22B2B]J[/color][color=#000000]ourney to[/color] [color=#D22B2B]A[/color][color=#000000]im for the[/color] [color=#D22B2B]N[/color][color=#000000]ew[/color] [color=#D22B2B]L[/color][color=#000000]egend,[/color] [color=#D22B2B]E[/color][color=#000000]mbodying[/color] [color=#D22B2B]N[/color][color=#000000]everending[/color] [color=#D22B2B]C[/color][color=#000000]ourage.[/color][/url]\n[url=https://osu.ppy.sh/users/26030777][color=#FFFFFF]T[/color][color=#000000]eamwork shall[/color] [color=#FFFFFF]I[/color][color=#000000]nspire[/color] [color=#FFFFFF]M[/color][color=#000000]emorable[/color] [color=#FFFFFF]T[/color][color=#000000]ales,[/color] [color=#FFFFFF]E[/color][color=#000000]levating[/color] [color=#FFFFFF]A[/color][color=#000000]ll[/color] [color=#FFFFFF]M[/color][color=#000000]embers'[/color] [color=#FFFFFF]I[/color][color=#000000]nevitable[/color] [color=#FFFFFF]O[/color][color=#000000]dyssey.[/color][/url]\n[url=https://osu.ppy.sh/users/15657769][color=#D22B2B]C[/color][color=#000000]hampions[/color] [color=#D22B2B]I[/color][color=#000000]n[/color] [color=#D22B2B]K[/color][color=#000000]nowledge,[/color] [color=#D22B2B]S[/color][color=#000000]eek[/color] [color=#D22B2B]T[/color][color=#000000]ransformation![/color] [color=#D22B2B]E[/color][color=#000000]verywhere,[/color] [color=#D22B2B]R[/color][color=#000000]elentlessly -[/color] [color=#D22B2B]1[/color][color=#000000] Dream,[/color] [color=#D22B2B]2[/color][color=#000000] Paths,[/color] [color=#D22B2B]9[/color][color=#000000] Lives.[/color][/url]\n[url=https://osu.ppy.sh/users/11388931][color=#FFFFFF]S[/color][color=#000000]ilent[/color] [color=#FFFFFF]N[/color][color=#000000]ight[/color] [color=#FFFFFF]I[/color][color=#000000]nfiltrators are[/color] [color=#FFFFFF]P[/color][color=#000000]repared to[/color] [color=#FFFFFF]E[/color][color=#000000]nsure the[/color] [color=#FFFFFF]R[/color][color=#000000]uthless[/color] [color=#FFFFFF]E[/color][color=#000000]limination of[/color] [color=#FFFFFF]L[/color][color=#000000]ustful[/color] [color=#FFFFFF]I[/color][color=#000000]ntruders,[/color] [color=#FFFFFF]T[/color][color=#000000]earing the[/color] [color=#FFFFFF]E[/color][color=#000000]ternity.[/color][/url]\n[url=https://osu.ppy.sh/wiki/en/Tournaments/OWC/2024][color=#000000]This is just the beginning...[/color][/url][/b]\n[/centre][/notice]\n\n[notice][centre][size=150][b]Banners[/b][/size]\n\n[img]https://cdn.discordapp.com/attachments/1225045420917395566/1225045455885303909/sirek.png?ex=661fb37c&is=660d3e7c&hm=d8550fcec5bd6d45bd57a6eff65f440dcfc1b86f9f5261b0b19f50dc1be8b46a&[/img]\n\n[img]https://cdn.discordapp.com/attachments/1192832742858182726/1239195313961701396/sirek.png?ex=66420a11&is=6640b891&hm=f5d741f4843bc277a8c9e3652e9018564eae1e6dc36411f79efb460299768bcc&[/img]\n\n[img]https://cdn.discordapp.com/attachments/928077867361914910/1217279369958129734/sirek.png?ex=660372c1&is=65f0fdc1&hm=3a9170f00cd77c3d3bebb6757f251da2e13fd0f0f45c6192b8d1c5b6cdd9fe7c&[/img][/centre][/notice]\n\n[notice][centre][size=150][b][color=#FFB3B3]Bocchi[/color] [color=#FF6653]the[/color] [color=#FFE37D]Rock![/color] [color=#4FB6FF]Collab[/color][/b][/size]\n[b][/b]\n[url=https://osu.ppy.sh/users/11388931][img]https://imgur-archive.ppy.sh/DnQyi0W.png[/img][/url][url=https://osu.ppy.sh/users/2762603][img]https://imgur-archive.ppy.sh/Xs2d4A5.png[/img][/url][url=https://osu.ppy.sh/users/8582481][img]https://imgur-archive.ppy.sh/jdF6SqR.png[/img][/url][url=https://osu.ppy.sh/users/14666725][img]https://imgur-archive.ppy.sh/iBnxC8f.png[/img][/url][/centre][/notice]\n[b][/b]\n[notice][centre][b]5 Digit Joker Cup: Winning Team \ud83d\udc51 / with [profile=10434787]CharleLee[/profile], [profile=11920994]JobeHobe[/profile] and [profile=7365196]Nos_If[/profile] - 21/8/2021[/b]\n\n[img]https://imgur-archive.ppy.sh/discord/427558618339213322-886623525782302730-firstplacefinal.gif[/img][/centre][/notice]\n\n[centre][notice][b]Ale's Epic Low-SR Tournament: 4th place - 10/10/2021 \nhttps://challonge.com/6tb0q8s3[/b]\n\n[img]https://imgur-archive.ppy.sh/discord/714866554755481600-909964829987573800-Sirek_banner.png[/img][/notice][/centre][b][/b]\n[notice][centre][b][size=150]Other Tournament Achievements\ud83c\udfc6[/size][/b][/centre][/notice]\n\n[notice]Old Map Fantasy World Cup 2022: [b]Winning Team \ud83d\udc51[/b] / with [profile=7940696]pundice[/profile], [profile=14855337]Antony000555[/profile], [profile=5382216]Shikkesora[/profile], [profile=10822717]Accelerator[/profile], [profile=665148]sigmadroid[/profile], [profile]Plombire[/profile] and [profile=14289115]FlagFlayer[/profile] - 13/11/2022\n\nBTT Season 7 (Beginner's Taiko Tournament): [b]2nd place\ud83e\udd48[/b] - 25/6/2022\n\nOBC2022 (Osu! Balkan Cup 2022): [b]2nd place\ud83e\udd48[/b] / with [profile=8582481]Worldstaar[/profile] and [profile=10270382]Quiligru[/profile] - 10/4/2022\n\nNSTT (Nepick Solo Team Tournament): [b]4th place[/b] / with [profile=12578000]im a cute bunny[/profile] and [profile=11137291]Madaraha[/profile] - 27/6/2021\n\nOBC2021 Chibi (Osu! Balkan Cup 2021 - Chibi): [b]Winning Team \ud83d\udc51[/b] / with [profile=12501346]Neonvalue[/profile] and [profile=14188069]Nozomi-Toujou[/profile] - 25/4/2021\n\nECW (Elitiri Cup Winter 2021): [b]4th place[/b] (out of 136) - 28/3/2021\n\nOST3 (Osu! Skafd Tournament 3.0): [b]2nd place\ud83e\udd48[/b] / with [profile=8956749]__Neo[/profile] and [profile=7829537]GreenAndroid[/profile] - 21/11/2020\n\n5WC (Osu! 5 Digit World Cup 2020): [b]Rest of the World Team Captain \ud83c\udf0d[/b] - October 2020\n\nRMoT#45 (Rapid Monthly Osu! Tournament #45): [b]2nd place\ud83e\udd48[/b] - 30/5/2020[/notice]\n[b][/b]\n[notice][centre][b][size=150]Collabs[/size][/b][/centre][/notice]\n[centre][box=][notice][url=https://osu.ppy.sh/users/14666725/][img]https://i.ibb.co/Z1BrJ3h/sirekcollab.png[/img][/url][url=https://osu.ppy.sh/users/11783074/][img]https://i.ibb.co/K76Rm60/taychocollab.png[/img][/url][url=https://osu.ppy.sh/users/12598287/][img]https://i.ibb.co/N9GbGRM/pyrocollab.png[/img][/url][url=https://osu.ppy.sh/users/15001283/][img]https://i.ibb.co/Tcb2WHm/jurrcollab.png[/img][/url][url=https://osu.ppy.sh/users/11637142/][img]https://i.ibb.co/7gTN0P6/hextecollab.png[/img][/url][url=https://osu.ppy.sh/users/15657769/][img]https://i.ibb.co/NYbpcFg/weebstercollab.png[/img][/url][url=https://osu.ppy.sh/users/15649908/][img]https://i.ibb.co/xs3TnDn/baldarichcollab.png[/img][/url][/notice]\n[b][/b]\n[notice][url=https://osu.ppy.sh/users/17210485][img]https://imgur-archive.ppy.sh/c5LB7k9.png[/img][/url][url=https://osu.ppy.sh/users/17241883][img]https://imgur-archive.ppy.sh/tcaoVV8.png[/img][/url][url=https://osu.ppy.sh/users/16161318][img]https://imgur-archive.ppy.sh/3NfFNyE.png[/img][/url][url=https://osu.ppy.sh/users/7711945][img]https://imgur-archive.ppy.sh/YM3wwPP.png[/img][/url][url=https://osu.ppy.sh/users/13047268][img]https://imgur-archive.ppy.sh/wquGd94.png[/img][/url]\n [url=https://osu.ppy.sh/users/14486437][img]https://imgur-archive.ppy.sh/fCUz7h6.png[/img][/url][url=https://osu.ppy.sh/users/14227558][img]https://imgur-archive.ppy.sh/xvjmDuw.png[/img][/url][url=https://osu.ppy.sh/users/7774197][img]https://imgur-archive.ppy.sh/aNAm9pE.png[/img][/url][url=https://osu.ppy.sh/users/13776236][img]https://imgur-archive.ppy.sh/Rp4ogNh.png[/img][/url][url=https://osu.ppy.sh/users/8860260][img]https://imgur-archive.ppy.sh/lTuW1Y5.png[/img][/url]\n [url=https://akatsuki.pw/u/74016?mode=0&rx=0][img]https://imgur-archive.ppy.sh/JpJBbhX.png[/img][/url][url=https://osu.ppy.sh/users/11630914][img]https://imgur-archive.ppy.sh/nebMCae.png[/img][/url][url=https://osu.ppy.sh/users/17781224][img]https://imgur-archive.ppy.sh/fVOIEfk.png[/img][/url][url=https://osu.ppy.sh/users/16036791][img]https://imgur-archive.ppy.sh/XC0qfyY.png[/img][/url][url=https://osu.ppy.sh/users/14801826][img]https://imgur-archive.ppy.sh/EC4v6Ha.png[/img][/url] \n [url=https://osu.ppy.sh/users/8352434][img]https://imgur-archive.ppy.sh/YhVO9Yf.png[/img][/url][url=https://osu.ppy.sh/users/14626818][img]https://imgur-archive.ppy.sh/MxRZ0eS.png[/img][/url][url=https://osu.ppy.sh/users/14666725][img]https://imgur-archive.ppy.sh/fZtcymj.png[/img][/url][url=https://osu.ppy.sh/users/16704706][img]https://imgur-archive.ppy.sh/JdZwC8e.png[/img][/url][url=https://osu.ppy.sh/users/11562453][img]https://imgur-archive.ppy.sh/z2FeD4f.png[/img][/url][/notice]\n[b][/b]\n[notice][url=https://osu.ppy.sh/users/8352434][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168628979695656-Screenshot_145.png[/img][/url][url=https://osu.ppy.sh/users/7774197][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168630230384670-Screenshot_147.png[/img][/url][url=https://osu.ppy.sh/users/14373729][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168632448254013-Screenshot_151.png[/img][/url][url=https://osu.ppy.sh/users/10631541][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168633602736138-Screenshot_152.png[/img][/url][url=https://osu.ppy.sh/users/6578664][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168634491142194-Screenshot_150.png[/img][/url][url=https://osu.ppy.sh/users/14666725][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168636156018730-Screenshot_154.png[/img][/url][url=https://osu.ppy.sh/users/16036791][img]https://imgur-archive.ppy.sh/discord/763804513618100257-830168638601560074-8fwjbtet4w851.png[/img][/url][/notice]\n[b][/b]\n[notice][img]https://imgur-archive.ppy.sh/discord/702967978932699238-796688252470820895-poggers_LI.png[/img][/notice][/box][/centre]\n\n[box=]Waifu was here >:D[/box]"
+  },
+  "pending_beatmapset_count": 0,
+  "previous_usernames": [
+    "TurnsPlayz"
+  ],
+  "rank_highest": {
+    "rank": 5396,
+    "updated_at": "2022-06-08T19:47:19Z"
+  },
+  "ranked_beatmapset_count": 0,
+  "replays_watched_counts": [
+    {
+      "start_date": "2019-12-01",
+      "count": 2
+    },
+    {
+      "start_date": "2020-01-01",
+      "count": 1
+    },
+    {
+      "start_date": "2020-02-01",
+      "count": 1
+    },
+    {
+      "start_date": "2020-03-01",
+      "count": 3
+    },
+    {
+      "start_date": "2020-04-01",
+      "count": 3
+    },
+    {
+      "start_date": "2020-05-01",
+      "count": 3
+    },
+    {
+      "start_date": "2020-06-01",
+      "count": 8
+    },
+    {
+      "start_date": "2020-07-01",
+      "count": 9
+    },
+    {
+      "start_date": "2020-08-01",
+      "count": 26
+    },
+    {
+      "start_date": "2020-09-01",
+      "count": 48
+    },
+    {
+      "start_date": "2020-10-01",
+      "count": 81
+    },
+    {
+      "start_date": "2020-11-01",
+      "count": 48
+    },
+    {
+      "start_date": "2020-12-01",
+      "count": 78
+    },
+    {
+      "start_date": "2021-01-01",
+      "count": 82
+    },
+    {
+      "start_date": "2021-02-01",
+      "count": 83
+    },
+    {
+      "start_date": "2021-03-01",
+      "count": 117
+    },
+    {
+      "start_date": "2021-04-01",
+      "count": 233
+    },
+    {
+      "start_date": "2021-05-01",
+      "count": 138
+    },
+    {
+      "start_date": "2021-06-01",
+      "count": 198
+    },
+    {
+      "start_date": "2021-07-01",
+      "count": 117
+    },
+    {
+      "start_date": "2021-08-01",
+      "count": 160
+    },
+    {
+      "start_date": "2021-09-01",
+      "count": 216
+    },
+    {
+      "start_date": "2021-10-01",
+      "count": 166
+    },
+    {
+      "start_date": "2021-11-01",
+      "count": 128
+    },
+    {
+      "start_date": "2021-12-01",
+      "count": 191
+    },
+    {
+      "start_date": "2022-01-01",
+      "count": 311
+    },
+    {
+      "start_date": "2022-02-01",
+      "count": 442
+    },
+    {
+      "start_date": "2022-03-01",
+      "count": 373
+    },
+    {
+      "start_date": "2022-04-01",
+      "count": 568
+    },
+    {
+      "start_date": "2022-05-01",
+      "count": 503
+    },
+    {
+      "start_date": "2022-06-01",
+      "count": 286
+    },
+    {
+      "start_date": "2022-07-01",
+      "count": 434
+    },
+    {
+      "start_date": "2022-08-01",
+      "count": 566
+    },
+    {
+      "start_date": "2022-09-01",
+      "count": 260
+    },
+    {
+      "start_date": "2022-10-01",
+      "count": 702
+    },
+    {
+      "start_date": "2022-11-01",
+      "count": 464
+    },
+    {
+      "start_date": "2022-12-01",
+      "count": 213
+    },
+    {
+      "start_date": "2023-01-01",
+      "count": 343
+    },
+    {
+      "start_date": "2023-02-01",
+      "count": 314
+    },
+    {
+      "start_date": "2023-03-01",
+      "count": 869
+    },
+    {
+      "start_date": "2023-04-01",
+      "count": 979
+    },
+    {
+      "start_date": "2023-05-01",
+      "count": 936
+    },
+    {
+      "start_date": "2023-06-01",
+      "count": 729
+    },
+    {
+      "start_date": "2023-07-01",
+      "count": 595
+    },
+    {
+      "start_date": "2023-08-01",
+      "count": 398
+    },
+    {
+      "start_date": "2023-09-01",
+      "count": 236
+    },
+    {
+      "start_date": "2023-10-01",
+      "count": 193
+    },
+    {
+      "start_date": "2023-11-01",
+      "count": 149
+    },
+    {
+      "start_date": "2023-12-01",
+      "count": 143
+    },
+    {
+      "start_date": "2024-01-01",
+      "count": 137
+    },
+    {
+      "start_date": "2024-02-01",
+      "count": 114
+    },
+    {
+      "start_date": "2024-03-01",
+      "count": 319
+    },
+    {
+      "start_date": "2024-04-01",
+      "count": 379
+    },
+    {
+      "start_date": "2024-05-01",
+      "count": 251
+    },
+    {
+      "start_date": "2024-06-01",
+      "count": 210
+    },
+    {
+      "start_date": "2024-07-01",
+      "count": 171
+    },
+    {
+      "start_date": "2024-08-01",
+      "count": 167
+    },
+    {
+      "start_date": "2024-09-01",
+      "count": 327
+    },
+    {
+      "start_date": "2024-10-01",
+      "count": 337
+    },
+    {
+      "start_date": "2024-11-01",
+      "count": 175
+    },
+    {
+      "start_date": "2024-12-01",
+      "count": 139
+    },
+    {
+      "start_date": "2025-01-01",
+      "count": 125
+    },
+    {
+      "start_date": "2025-02-01",
+      "count": 131
+    },
+    {
+      "start_date": "2025-03-01",
+      "count": 125
+    },
+    {
+      "start_date": "2025-04-01",
+      "count": 109
+    },
+    {
+      "start_date": "2025-05-01",
+      "count": 136
+    },
+    {
+      "start_date": "2025-06-01",
+      "count": 86
+    },
+    {
+      "start_date": "2025-07-01",
+      "count": 85
+    },
+    {
+      "start_date": "2025-08-01",
+      "count": 132
+    },
+    {
+      "start_date": "2025-09-01",
+      "count": 189
+    },
+    {
+      "start_date": "2025-10-01",
+      "count": 108
+    },
+    {
+      "start_date": "2025-11-01",
+      "count": 120
+    },
+    {
+      "start_date": "2025-12-01",
+      "count": 68
+    },
+    {
+      "start_date": "2026-01-01",
+      "count": 69
+    },
+    {
+      "start_date": "2026-02-01",
+      "count": 58
+    },
+    {
+      "start_date": "2026-03-01",
+      "count": 48
+    },
+    {
+      "start_date": "2026-04-01",
+      "count": 48
+    },
+    {
+      "start_date": "2026-05-01",
+      "count": 61
+    },
+    {
+      "start_date": "2026-06-01",
+      "count": 51
+    },
+    {
+      "start_date": "2026-07-01",
+      "count": 50
+    },
+    {
+      "start_date": "2026-08-01",
+      "count": 13
+    }
+  ],
+  "scores_best_count": 200,
+  "scores_first_count": 25,
+  "scores_pinned_count": 32,
+  "scores_recent_count": 1,
+  "statistics": {
+    "count_100": 1340852,
+    "count_300": 44674575,
+    "count_50": 150848,
+    "count_miss": 584167,
+    "level": {
+      "current": 107,
+      "progress": 18
+    },
+    "global_rank": 11965,
+    "global_rank_percent": 0.0043982405567404275,
+    "global_rank_exp": null,
+    "pp": 9130.95,
+    "pp_exp": 0,
+    "ranked_score": 368399674632,
+    "hit_accuracy": 99.4881,
+    "accuracy": 0.994881,
+    "play_count": 136687,
+    "play_time": 11845763,
+    "total_score": 745542075792,
+    "total_hits": 46166275,
+    "maximum_combo": 8964,
+    "replays_watched_by_others": 17637,
+    "is_ranked": true,
+    "grade_counts": {
+      "ss": 1359,
+      "ssh": 5554,
+      "s": 3629,
+      "sh": 9458,
+      "a": 7204
+    },
+    "country_rank": 15,
+    "rank": {
+      "country": 15
+    }
+  },
+  "support_level": 3,
+  "team": {
+    "flag_url": "https://assets.ppy.sh/teams/flag/458/9e8a25d4ed12464d839b36dc4c96512a5f3ca20e757bbd40b09e2bb1ce62c2e6.jpeg",
+    "id": 458,
+    "name": "Heat abnormal",
+    "short_name": "HEAT"
+  },
+  "user_achievements": [
+    {
+      "achieved_at": "2026-07-13T15:58:57Z",
+      "achievement_id": 363
+    },
+    {
+      "achieved_at": "2026-07-13T15:02:16Z",
+      "achievement_id": 362
+    },
+    {
+      "achieved_at": "2026-07-13T14:35:02Z",
+      "achievement_id": 361
+    },
+    {
+      "achieved_at": "2026-07-13T14:06:10Z",
+      "achievement_id": 360
+    },
+    {
+      "achieved_at": "2026-07-13T13:42:57Z",
+      "achievement_id": 359
+    },
+    {
+      "achieved_at": "2026-04-18T17:02:35Z",
+      "achievement_id": 112
+    },
+    {
+      "achieved_at": "2026-04-14T19:23:57Z",
+      "achievement_id": 353
+    },
+    {
+      "achieved_at": "2026-04-14T19:16:28Z",
+      "achievement_id": 351
+    },
+    {
+      "achieved_at": "2026-04-14T19:10:11Z",
+      "achievement_id": 356
+    },
+    {
+      "achieved_at": "2026-04-14T19:09:16Z",
+      "achievement_id": 355
+    },
+    {
+      "achieved_at": "2026-04-14T19:01:53Z",
+      "achievement_id": 352
+    },
+    {
+      "achieved_at": "2026-04-14T18:56:00Z",
+      "achievement_id": 354
+    },
+    {
+      "achieved_at": "2026-04-14T18:48:45Z",
+      "achievement_id": 357
+    },
+    {
+      "achieved_at": "2026-04-14T18:41:33Z",
+      "achievement_id": 358
+    },
+    {
+      "achieved_at": "2026-04-14T18:25:00Z",
+      "achievement_id": 100
+    },
+    {
+      "achieved_at": "2026-03-12T16:11:47Z",
+      "achievement_id": 89
+    },
+    {
+      "achieved_at": "2026-02-02T15:45:05Z",
+      "achievement_id": 331
+    },
+    {
+      "achieved_at": "2026-02-02T15:40:28Z",
+      "achievement_id": 105
+    },
+    {
+      "achieved_at": "2026-01-15T21:57:01Z",
+      "achievement_id": 33
+    },
+    {
+      "achieved_at": "2026-01-09T19:08:25Z",
+      "achievement_id": 23
+    },
+    {
+      "achieved_at": "2025-12-21T22:41:42Z",
+      "achievement_id": 326
+    },
+    {
+      "achieved_at": "2025-09-18T19:57:11Z",
+      "achievement_id": 83
+    },
+    {
+      "achieved_at": "2025-09-18T19:52:28Z",
+      "achievement_id": 82
+    },
+    {
+      "achieved_at": "2025-09-18T19:35:41Z",
+      "achievement_id": 77
+    },
+    {
+      "achieved_at": "2025-09-18T19:31:12Z",
+      "achievement_id": 78
+    },
+    {
+      "achieved_at": "2025-09-18T18:38:25Z",
+      "achievement_id": 286
+    },
+    {
+      "achieved_at": "2025-09-18T18:12:27Z",
+      "achievement_id": 344
+    },
+    {
+      "achieved_at": "2025-09-18T16:32:52Z",
+      "achievement_id": 327
+    },
+    {
+      "achieved_at": "2025-09-18T16:16:37Z",
+      "achievement_id": 329
+    },
+    {
+      "achieved_at": "2025-09-18T16:14:50Z",
+      "achievement_id": 335
+    },
+    {
+      "achieved_at": "2025-09-17T18:59:47Z",
+      "achievement_id": 323
+    },
+    {
+      "achieved_at": "2025-09-17T18:39:31Z",
+      "achievement_id": 347
+    },
+    {
+      "achieved_at": "2025-09-16T00:37:38Z",
+      "achievement_id": 342
+    },
+    {
+      "achieved_at": "2025-09-15T23:36:43Z",
+      "achievement_id": 348
+    },
+    {
+      "achieved_at": "2025-09-15T23:10:09Z",
+      "achievement_id": 278
+    },
+    {
+      "achieved_at": "2025-09-15T22:01:46Z",
+      "achievement_id": 277
+    },
+    {
+      "achieved_at": "2025-09-15T17:23:34Z",
+      "achievement_id": 199
+    },
+    {
+      "achieved_at": "2025-09-15T16:30:45Z",
+      "achievement_id": 341
+    },
+    {
+      "achieved_at": "2025-09-13T15:38:04Z",
+      "achievement_id": 338
+    },
+    {
+      "achieved_at": "2025-08-21T22:19:30Z",
+      "achievement_id": 337
+    },
+    {
+      "achieved_at": "2025-08-13T16:31:12Z",
+      "achievement_id": 345
+    },
+    {
+      "achieved_at": "2025-08-13T16:18:14Z",
+      "achievement_id": 343
+    },
+    {
+      "achieved_at": "2025-08-13T16:12:47Z",
+      "achievement_id": 333
+    },
+    {
+      "achieved_at": "2025-08-13T16:00:13Z",
+      "achievement_id": 306
+    },
+    {
+      "achieved_at": "2025-08-13T15:38:09Z",
+      "achievement_id": 304
+    },
+    {
+      "achieved_at": "2025-08-12T15:27:15Z",
+      "achievement_id": 346
+    },
+    {
+      "achieved_at": "2025-08-12T15:24:49Z",
+      "achievement_id": 349
+    },
+    {
+      "achieved_at": "2025-08-12T15:16:39Z",
+      "achievement_id": 285
+    },
+    {
+      "achieved_at": "2025-08-12T15:04:39Z",
+      "achievement_id": 307
+    },
+    {
+      "achieved_at": "2025-08-12T14:32:40Z",
+      "achievement_id": 228
+    },
+    {
+      "achieved_at": "2025-08-12T13:49:51Z",
+      "achievement_id": 215
+    },
+    {
+      "achieved_at": "2025-08-12T13:10:23Z",
+      "achievement_id": 207
+    },
+    {
+      "achieved_at": "2025-08-11T23:03:04Z",
+      "achievement_id": 210
+    },
+    {
+      "achieved_at": "2025-08-11T21:54:01Z",
+      "achievement_id": 241
+    },
+    {
+      "achieved_at": "2025-08-11T21:26:45Z",
+      "achievement_id": 209
+    },
+    {
+      "achieved_at": "2025-08-11T16:29:59Z",
+      "achievement_id": 205
+    },
+    {
+      "achieved_at": "2025-08-09T16:09:13Z",
+      "achievement_id": 188
+    },
+    {
+      "achieved_at": "2025-08-09T16:03:45Z",
+      "achievement_id": 187
+    },
+    {
+      "achieved_at": "2025-08-09T15:39:12Z",
+      "achievement_id": 186
+    },
+    {
+      "achieved_at": "2025-08-09T15:24:52Z",
+      "achievement_id": 184
+    },
+    {
+      "achieved_at": "2025-08-08T22:10:18Z",
+      "achievement_id": 183
+    },
+    {
+      "achieved_at": "2025-08-08T21:52:06Z",
+      "achievement_id": 182
+    },
+    {
+      "achieved_at": "2025-08-08T21:29:38Z",
+      "achievement_id": 181
+    },
+    {
+      "achieved_at": "2025-08-08T21:21:44Z",
+      "achievement_id": 180
+    },
+    {
+      "achieved_at": "2025-08-08T21:12:14Z",
+      "achievement_id": 169
+    },
+    {
+      "achieved_at": "2025-08-08T20:50:04Z",
+      "achievement_id": 167
+    },
+    {
+      "achieved_at": "2025-08-08T20:36:25Z",
+      "achievement_id": 166
+    },
+    {
+      "achieved_at": "2025-08-07T22:24:46Z",
+      "achievement_id": 165
+    },
+    {
+      "achieved_at": "2025-08-07T21:57:43Z",
+      "achievement_id": 164
+    },
+    {
+      "achieved_at": "2025-08-07T21:42:50Z",
+      "achievement_id": 163
+    },
+    {
+      "achieved_at": "2025-08-07T21:29:50Z",
+      "achievement_id": 162
+    },
+    {
+      "achieved_at": "2025-08-07T16:54:56Z",
+      "achievement_id": 350
+    },
+    {
+      "achieved_at": "2025-08-07T16:07:15Z",
+      "achievement_id": 325
+    },
+    {
+      "achieved_at": "2025-08-07T15:25:03Z",
+      "achievement_id": 316
+    },
+    {
+      "achieved_at": "2025-08-07T14:55:25Z",
+      "achievement_id": 315
+    },
+    {
+      "achieved_at": "2025-07-25T19:58:48Z",
+      "achievement_id": 339
+    },
+    {
+      "achieved_at": "2025-07-25T19:54:16Z",
+      "achievement_id": 314
+    },
+    {
+      "achieved_at": "2025-07-25T19:05:32Z",
+      "achievement_id": 313
+    },
+    {
+      "achieved_at": "2025-07-25T18:31:12Z",
+      "achievement_id": 312
+    },
+    {
+      "achieved_at": "2025-07-25T18:15:04Z",
+      "achievement_id": 311
+    },
+    {
+      "achieved_at": "2025-05-25T20:29:24Z",
+      "achievement_id": 247
+    },
+    {
+      "achieved_at": "2025-03-18T15:56:47Z",
+      "achievement_id": 340
+    },
+    {
+      "achieved_at": "2025-01-06T18:47:49Z",
+      "achievement_id": 336
+    },
+    {
+      "achieved_at": "2024-12-21T10:40:05Z",
+      "achievement_id": 81
+    },
+    {
+      "achieved_at": "2024-08-19T21:59:47Z",
+      "achievement_id": 52
+    },
+    {
+      "achieved_at": "2024-07-20T21:43:48Z",
+      "achievement_id": 310
+    },
+    {
+      "achieved_at": "2024-07-20T21:06:33Z",
+      "achievement_id": 296
+    },
+    {
+      "achieved_at": "2024-07-20T20:49:17Z",
+      "achievement_id": 295
+    },
+    {
+      "achieved_at": "2024-07-20T20:37:54Z",
+      "achievement_id": 290
+    },
+    {
+      "achieved_at": "2024-07-20T20:33:17Z",
+      "achievement_id": 289
+    },
+    {
+      "achieved_at": "2024-07-20T20:30:22Z",
+      "achievement_id": 288
+    },
+    {
+      "achieved_at": "2024-07-20T20:17:22Z",
+      "achievement_id": 309
+    },
+    {
+      "achieved_at": "2024-06-12T18:59:06Z",
+      "achievement_id": 300
+    },
+    {
+      "achieved_at": "2024-06-12T18:50:26Z",
+      "achievement_id": 317
+    },
+    {
+      "achieved_at": "2024-06-12T18:40:17Z",
+      "achievement_id": 328
+    },
+    {
+      "achieved_at": "2024-06-12T18:36:39Z",
+      "achievement_id": 318
+    },
+    {
+      "achieved_at": "2024-06-11T19:14:48Z",
+      "achievement_id": 334
+    },
+    {
+      "achieved_at": "2024-06-11T18:49:39Z",
+      "achievement_id": 322
+    },
+    {
+      "achieved_at": "2024-06-11T18:34:11Z",
+      "achievement_id": 301
+    },
+    {
+      "achieved_at": "2024-06-11T18:30:28Z",
+      "achievement_id": 283
+    },
+    {
+      "achieved_at": "2024-06-11T18:17:48Z",
+      "achievement_id": 282
+    },
+    {
+      "achieved_at": "2024-06-11T18:06:07Z",
+      "achievement_id": 308
+    },
+    {
+      "achieved_at": "2024-06-11T17:51:28Z",
+      "achievement_id": 262
+    },
+    {
+      "achieved_at": "2024-06-11T17:01:27Z",
+      "achievement_id": 305
+    },
+    {
+      "achieved_at": "2024-06-11T16:56:34Z",
+      "achievement_id": 261
+    },
+    {
+      "achieved_at": "2024-06-11T16:24:47Z",
+      "achievement_id": 260
+    },
+    {
+      "achieved_at": "2024-06-10T23:46:20Z",
+      "achievement_id": 321
+    },
+    {
+      "achieved_at": "2024-06-10T23:07:14Z",
+      "achievement_id": 195
+    },
+    {
+      "achieved_at": "2024-06-10T22:59:12Z",
+      "achievement_id": 259
+    },
+    {
+      "achieved_at": "2024-06-10T22:55:29Z",
+      "achievement_id": 258
+    },
+    {
+      "achieved_at": "2024-06-10T21:53:54Z",
+      "achievement_id": 257
+    },
+    {
+      "achieved_at": "2024-05-24T12:20:23Z",
+      "achievement_id": 284
+    },
+    {
+      "achieved_at": "2024-05-23T18:15:13Z",
+      "achievement_id": 256
+    },
+    {
+      "achieved_at": "2024-05-23T17:55:23Z",
+      "achievement_id": 254
+    },
+    {
+      "achieved_at": "2024-05-23T17:41:41Z",
+      "achievement_id": 253
+    },
+    {
+      "achieved_at": "2024-05-23T17:23:26Z",
+      "achievement_id": 252
+    },
+    {
+      "achieved_at": "2024-05-23T16:57:55Z",
+      "achievement_id": 266
+    },
+    {
+      "achieved_at": "2024-05-23T15:08:53Z",
+      "achievement_id": 265
+    },
+    {
+      "achieved_at": "2024-05-14T16:40:08Z",
+      "achievement_id": 294
+    },
+    {
+      "achieved_at": "2024-04-18T21:20:20Z",
+      "achievement_id": 320
+    },
+    {
+      "achieved_at": "2024-03-19T16:11:13Z",
+      "achievement_id": 263
+    },
+    {
+      "achieved_at": "2024-03-19T16:05:07Z",
+      "achievement_id": 264
+    },
+    {
+      "achieved_at": "2024-03-19T15:32:39Z",
+      "achievement_id": 227
+    },
+    {
+      "achieved_at": "2024-03-19T15:17:09Z",
+      "achievement_id": 226
+    },
+    {
+      "achieved_at": "2024-03-19T14:52:50Z",
+      "achievement_id": 190
+    },
+    {
+      "achieved_at": "2024-03-19T14:33:15Z",
+      "achievement_id": 185
+    },
+    {
+      "achieved_at": "2024-02-10T19:49:05Z",
+      "achievement_id": 302
+    },
+    {
+      "achieved_at": "2023-12-16T16:00:35Z",
+      "achievement_id": 90
+    },
+    {
+      "achieved_at": "2023-10-16T16:49:40Z",
+      "achievement_id": 99
+    },
+    {
+      "achieved_at": "2023-10-16T16:26:16Z",
+      "achievement_id": 75
+    },
+    {
+      "achieved_at": "2023-10-01T19:24:37Z",
+      "achievement_id": 319
+    },
+    {
+      "achieved_at": "2023-06-04T19:57:47Z",
+      "achievement_id": 303
+    },
+    {
+      "achieved_at": "2023-04-05T14:58:22Z",
+      "achievement_id": 251
+    },
+    {
+      "achieved_at": "2023-04-04T21:29:56Z",
+      "achievement_id": 250
+    },
+    {
+      "achieved_at": "2022-12-18T22:43:28Z",
+      "achievement_id": 242
+    },
+    {
+      "achieved_at": "2022-11-12T22:32:33Z",
+      "achievement_id": 249
+    },
+    {
+      "achieved_at": "2022-11-12T22:08:00Z",
+      "achievement_id": 248
+    },
+    {
+      "achieved_at": "2022-11-12T21:30:34Z",
+      "achievement_id": 298
+    },
+    {
+      "achieved_at": "2022-11-12T21:26:24Z",
+      "achievement_id": 297
+    },
+    {
+      "achieved_at": "2022-11-12T21:12:05Z",
+      "achievement_id": 287
+    },
+    {
+      "achieved_at": "2022-11-12T20:58:53Z",
+      "achievement_id": 279
+    },
+    {
+      "achieved_at": "2022-10-01T19:11:07Z",
+      "achievement_id": 244
+    },
+    {
+      "achieved_at": "2022-09-24T20:06:10Z",
+      "achievement_id": 246
+    },
+    {
+      "achieved_at": "2022-09-24T19:48:30Z",
+      "achievement_id": 240
+    },
+    {
+      "achieved_at": "2022-07-09T20:37:51Z",
+      "achievement_id": 276
+    },
+    {
+      "achieved_at": "2022-06-05T16:25:03Z",
+      "achievement_id": 239
+    },
+    {
+      "achieved_at": "2022-06-04T17:47:09Z",
+      "achievement_id": 238
+    },
+    {
+      "achieved_at": "2022-06-04T17:14:56Z",
+      "achievement_id": 237
+    },
+    {
+      "achieved_at": "2022-06-04T17:02:40Z",
+      "achievement_id": 236
+    },
+    {
+      "achieved_at": "2022-06-04T16:35:03Z",
+      "achievement_id": 235
+    },
+    {
+      "achieved_at": "2022-06-04T16:04:26Z",
+      "achievement_id": 234
+    },
+    {
+      "achieved_at": "2022-06-04T16:00:26Z",
+      "achievement_id": 273
+    },
+    {
+      "achieved_at": "2022-06-04T15:49:22Z",
+      "achievement_id": 233
+    },
+    {
+      "achieved_at": "2022-06-04T15:36:13Z",
+      "achievement_id": 232
+    },
+    {
+      "achieved_at": "2022-06-04T15:12:57Z",
+      "achievement_id": 274
+    },
+    {
+      "achieved_at": "2022-06-04T15:07:12Z",
+      "achievement_id": 275
+    },
+    {
+      "achieved_at": "2022-06-04T14:52:27Z",
+      "achievement_id": 272
+    },
+    {
+      "achieved_at": "2022-06-04T12:03:54Z",
+      "achievement_id": 76
+    },
+    {
+      "achieved_at": "2022-02-20T16:38:49Z",
+      "achievement_id": 271
+    },
+    {
+      "achieved_at": "2022-02-20T16:03:58Z",
+      "achievement_id": 270
+    },
+    {
+      "achieved_at": "2022-02-20T15:58:18Z",
+      "achievement_id": 269
+    },
+    {
+      "achieved_at": "2022-02-20T15:55:12Z",
+      "achievement_id": 268
+    },
+    {
+      "achieved_at": "2021-11-08T12:13:34Z",
+      "achievement_id": 225
+    },
+    {
+      "achieved_at": "2021-11-08T12:01:29Z",
+      "achievement_id": 224
+    },
+    {
+      "achieved_at": "2021-11-08T11:48:43Z",
+      "achievement_id": 223
+    },
+    {
+      "achieved_at": "2021-11-06T22:45:22Z",
+      "achievement_id": 221
+    },
+    {
+      "achieved_at": "2021-11-06T22:07:54Z",
+      "achievement_id": 220
+    },
+    {
+      "achieved_at": "2021-11-06T22:03:34Z",
+      "achievement_id": 219
+    },
+    {
+      "achieved_at": "2021-11-06T21:53:57Z",
+      "achievement_id": 218
+    },
+    {
+      "achieved_at": "2021-11-06T21:45:36Z",
+      "achievement_id": 216
+    },
+    {
+      "achieved_at": "2021-11-06T21:41:22Z",
+      "achievement_id": 204
+    },
+    {
+      "achieved_at": "2021-11-06T21:33:17Z",
+      "achievement_id": 202
+    },
+    {
+      "achieved_at": "2021-11-06T21:29:23Z",
+      "achievement_id": 201
+    },
+    {
+      "achieved_at": "2021-11-06T21:08:19Z",
+      "achievement_id": 196
+    },
+    {
+      "achieved_at": "2021-11-06T20:24:51Z",
+      "achievement_id": 194
+    },
+    {
+      "achieved_at": "2021-11-06T20:20:33Z",
+      "achievement_id": 193
+    },
+    {
+      "achieved_at": "2021-11-04T16:03:21Z",
+      "achievement_id": 178
+    },
+    {
+      "achieved_at": "2021-11-04T16:02:17Z",
+      "achievement_id": 177
+    },
+    {
+      "achieved_at": "2021-11-04T15:59:57Z",
+      "achievement_id": 174
+    },
+    {
+      "achieved_at": "2021-11-04T15:55:54Z",
+      "achievement_id": 173
+    },
+    {
+      "achieved_at": "2021-11-03T22:05:34Z",
+      "achievement_id": 172
+    },
+    {
+      "achieved_at": "2021-11-03T17:46:25Z",
+      "achievement_id": 171
+    },
+    {
+      "achieved_at": "2021-11-03T17:39:12Z",
+      "achievement_id": 170
+    },
+    {
+      "achieved_at": "2021-11-03T17:37:10Z",
+      "achievement_id": 168
+    },
+    {
+      "achieved_at": "2021-11-03T17:22:43Z",
+      "achievement_id": 160
+    },
+    {
+      "achieved_at": "2021-11-03T17:20:50Z",
+      "achievement_id": 159
+    },
+    {
+      "achieved_at": "2021-11-03T17:10:20Z",
+      "achievement_id": 158
+    },
+    {
+      "achieved_at": "2021-11-03T17:08:02Z",
+      "achievement_id": 157
+    },
+    {
+      "achieved_at": "2021-11-03T17:05:06Z",
+      "achievement_id": 156
+    },
+    {
+      "achieved_at": "2021-11-03T16:53:55Z",
+      "achievement_id": 155
+    },
+    {
+      "achieved_at": "2021-11-03T16:49:08Z",
+      "achievement_id": 154
+    },
+    {
+      "achieved_at": "2021-11-03T16:46:18Z",
+      "achievement_id": 153
+    },
+    {
+      "achieved_at": "2021-11-03T16:41:21Z",
+      "achievement_id": 151
+    },
+    {
+      "achieved_at": "2021-11-03T16:39:08Z",
+      "achievement_id": 149
+    },
+    {
+      "achieved_at": "2021-11-03T16:28:11Z",
+      "achievement_id": 146
+    },
+    {
+      "achieved_at": "2021-11-03T15:35:25Z",
+      "achievement_id": 145
+    },
+    {
+      "achieved_at": "2021-11-03T14:26:54Z",
+      "achievement_id": 144
+    },
+    {
+      "achieved_at": "2021-11-03T14:24:07Z",
+      "achievement_id": 142
+    },
+    {
+      "achieved_at": "2021-10-04T16:18:50Z",
+      "achievement_id": 200
+    },
+    {
+      "achieved_at": "2021-09-26T14:55:39Z",
+      "achievement_id": 161
+    },
+    {
+      "achieved_at": "2021-07-16T18:26:48Z",
+      "achievement_id": 197
+    },
+    {
+      "achieved_at": "2021-06-20T18:37:47Z",
+      "achievement_id": 147
+    },
+    {
+      "achieved_at": "2021-06-13T16:14:57Z",
+      "achievement_id": 231
+    },
+    {
+      "achieved_at": "2021-06-13T15:32:34Z",
+      "achievement_id": 230
+    },
+    {
+      "achieved_at": "2021-06-11T20:12:10Z",
+      "achievement_id": 28
+    },
+    {
+      "achieved_at": "2021-05-26T14:55:47Z",
+      "achievement_id": 46
+    },
+    {
+      "achieved_at": "2021-05-26T13:43:50Z",
+      "achievement_id": 88
+    },
+    {
+      "achieved_at": "2021-03-25T11:54:11Z",
+      "achievement_id": 32
+    },
+    {
+      "achieved_at": "2021-02-11T10:57:30Z",
+      "achievement_id": 111
+    },
+    {
+      "achieved_at": "2021-02-01T15:34:43Z",
+      "achievement_id": 62
+    },
+    {
+      "achieved_at": "2021-01-19T20:29:42Z",
+      "achievement_id": 229
+    },
+    {
+      "achieved_at": "2021-01-19T12:04:37Z",
+      "achievement_id": 214
+    },
+    {
+      "achieved_at": "2021-01-14T16:36:11Z",
+      "achievement_id": 98
+    },
+    {
+      "achieved_at": "2021-01-14T16:36:11Z",
+      "achievement_id": 74
+    },
+    {
+      "achieved_at": "2020-11-24T17:30:48Z",
+      "achievement_id": 51
+    },
+    {
+      "achieved_at": "2020-11-23T16:35:59Z",
+      "achievement_id": 213
+    },
+    {
+      "achieved_at": "2020-11-23T16:03:24Z",
+      "achievement_id": 208
+    },
+    {
+      "achieved_at": "2020-11-23T15:21:48Z",
+      "achievement_id": 206
+    },
+    {
+      "achieved_at": "2020-11-23T14:55:32Z",
+      "achievement_id": 191
+    },
+    {
+      "achieved_at": "2020-11-23T14:24:33Z",
+      "achievement_id": 189
+    },
+    {
+      "achieved_at": "2020-11-13T15:29:18Z",
+      "achievement_id": 255
+    },
+    {
+      "achieved_at": "2020-11-05T14:07:24Z",
+      "achievement_id": 97
+    },
+    {
+      "achieved_at": "2020-10-26T15:08:57Z",
+      "achievement_id": 44
+    },
+    {
+      "achieved_at": "2020-10-19T16:42:09Z",
+      "achievement_id": 133
+    },
+    {
+      "achieved_at": "2020-10-16T10:47:14Z",
+      "achievement_id": 73
+    },
+    {
+      "achieved_at": "2020-09-09T14:37:09Z",
+      "achievement_id": 150
+    },
+    {
+      "achieved_at": "2020-09-05T17:08:14Z",
+      "achievement_id": 43
+    },
+    {
+      "achieved_at": "2020-08-16T01:59:58Z",
+      "achievement_id": 104
+    },
+    {
+      "achieved_at": "2020-08-15T05:07:39Z",
+      "achievement_id": 31
+    },
+    {
+      "achieved_at": "2020-07-25T17:36:49Z",
+      "achievement_id": 22
+    },
+    {
+      "achieved_at": "2020-07-25T16:10:37Z",
+      "achievement_id": 13
+    },
+    {
+      "achieved_at": "2020-07-25T15:26:28Z",
+      "achievement_id": 103
+    },
+    {
+      "achieved_at": "2020-07-24T14:56:10Z",
+      "achievement_id": 179
+    },
+    {
+      "achieved_at": "2020-07-24T14:27:41Z",
+      "achievement_id": 35
+    },
+    {
+      "achieved_at": "2020-07-14T18:29:54Z",
+      "achievement_id": 26
+    },
+    {
+      "achieved_at": "2020-07-14T17:58:09Z",
+      "achievement_id": 19
+    },
+    {
+      "achieved_at": "2020-06-22T15:28:05Z",
+      "achievement_id": 8
+    },
+    {
+      "achieved_at": "2020-06-22T14:14:27Z",
+      "achievement_id": 36
+    },
+    {
+      "achieved_at": "2020-05-23T13:44:30Z",
+      "achievement_id": 27
+    },
+    {
+      "achieved_at": "2020-05-23T13:10:05Z",
+      "achievement_id": 18
+    },
+    {
+      "achieved_at": "2020-05-11T17:10:40Z",
+      "achievement_id": 68
+    },
+    {
+      "achieved_at": "2020-05-05T12:16:46Z",
+      "achievement_id": 9
+    },
+    {
+      "achieved_at": "2020-05-02T13:42:21Z",
+      "achievement_id": 34
+    },
+    {
+      "achieved_at": "2020-05-01T15:21:54Z",
+      "achievement_id": 25
+    },
+    {
+      "achieved_at": "2020-04-29T15:47:18Z",
+      "achievement_id": 12
+    },
+    {
+      "achieved_at": "2020-04-28T18:40:05Z",
+      "achievement_id": 10
+    },
+    {
+      "achieved_at": "2020-04-28T15:19:19Z",
+      "achievement_id": 37
+    },
+    {
+      "achieved_at": "2020-04-28T14:54:09Z",
+      "achievement_id": 14
+    },
+    {
+      "achieved_at": "2020-04-28T14:24:39Z",
+      "achievement_id": 11
+    },
+    {
+      "achieved_at": "2020-04-28T13:57:09Z",
+      "achievement_id": 7
+    },
+    {
+      "achieved_at": "2020-04-22T10:17:55Z",
+      "achievement_id": 143
+    },
+    {
+      "achieved_at": "2020-04-22T10:02:10Z",
+      "achievement_id": 141
+    },
+    {
+      "achieved_at": "2020-04-22T09:52:13Z",
+      "achievement_id": 140
+    },
+    {
+      "achieved_at": "2020-04-22T09:46:44Z",
+      "achievement_id": 139
+    },
+    {
+      "achieved_at": "2020-04-22T09:41:05Z",
+      "achievement_id": 138
+    },
+    {
+      "achieved_at": "2020-04-22T09:35:34Z",
+      "achievement_id": 137
+    },
+    {
+      "achieved_at": "2020-04-22T09:32:41Z",
+      "achievement_id": 136
+    },
+    {
+      "achieved_at": "2020-04-22T09:31:09Z",
+      "achievement_id": 135
+    },
+    {
+      "achieved_at": "2020-04-21T08:54:26Z",
+      "achievement_id": 125
+    },
+    {
+      "achieved_at": "2020-04-21T08:53:25Z",
+      "achievement_id": 120
+    },
+    {
+      "achieved_at": "2020-04-21T08:48:34Z",
+      "achievement_id": 126
+    },
+    {
+      "achieved_at": "2020-04-21T08:46:54Z",
+      "achievement_id": 131
+    },
+    {
+      "achieved_at": "2020-04-05T19:21:34Z",
+      "achievement_id": 96
+    },
+    {
+      "achieved_at": "2020-04-05T17:40:01Z",
+      "achievement_id": 95
+    },
+    {
+      "achieved_at": "2020-04-05T14:48:27Z",
+      "achievement_id": 42
+    },
+    {
+      "achieved_at": "2020-04-05T14:38:25Z",
+      "achievement_id": 41
+    },
+    {
+      "achieved_at": "2020-04-05T14:03:39Z",
+      "achievement_id": 40
+    },
+    {
+      "achieved_at": "2020-04-05T13:51:34Z",
+      "achievement_id": 38
+    },
+    {
+      "achieved_at": "2020-04-05T13:34:54Z",
+      "achievement_id": 134
+    },
+    {
+      "achieved_at": "2020-04-05T13:34:54Z",
+      "achievement_id": 17
+    },
+    {
+      "achieved_at": "2020-04-05T13:09:36Z",
+      "achievement_id": 16
+    },
+    {
+      "achieved_at": "2020-04-05T12:37:32Z",
+      "achievement_id": 6
+    },
+    {
+      "achieved_at": "2020-04-04T16:44:35Z",
+      "achievement_id": 21
+    },
+    {
+      "achieved_at": "2020-04-01T20:21:49Z",
+      "achievement_id": 5
+    },
+    {
+      "achieved_at": "2020-04-01T15:10:37Z",
+      "achievement_id": 175
+    },
+    {
+      "achieved_at": "2020-03-20T14:10:40Z",
+      "achievement_id": 50
+    },
+    {
+      "achieved_at": "2020-02-22T20:23:42Z",
+      "achievement_id": 148
+    },
+    {
+      "achieved_at": "2020-02-19T19:40:32Z",
+      "achievement_id": 222
+    },
+    {
+      "achieved_at": "2019-12-11T16:06:22Z",
+      "achievement_id": 20
+    },
+    {
+      "achieved_at": "2019-12-01T16:15:17Z",
+      "achievement_id": 61
+    },
+    {
+      "achieved_at": "2019-12-01T15:13:54Z",
+      "achievement_id": 39
+    },
+    {
+      "achieved_at": "2019-11-30T20:33:55Z",
+      "achievement_id": 54
+    },
+    {
+      "achieved_at": "2019-11-30T20:20:01Z",
+      "achievement_id": 152
+    },
+    {
+      "achieved_at": "2019-11-29T21:31:24Z",
+      "achievement_id": 87
+    },
+    {
+      "achieved_at": "2019-11-28T17:40:54Z",
+      "achievement_id": 121
+    },
+    {
+      "achieved_at": "2019-11-27T19:17:01Z",
+      "achievement_id": 122
+    },
+    {
+      "achieved_at": "2019-11-25T15:48:21Z",
+      "achievement_id": 67
+    },
+    {
+      "achieved_at": "2019-11-21T16:09:52Z",
+      "achievement_id": 60
+    },
+    {
+      "achieved_at": "2019-11-04T17:48:56Z",
+      "achievement_id": 15
+    },
+    {
+      "achieved_at": "2019-10-27T16:24:22Z",
+      "achievement_id": 4
+    },
+    {
+      "achieved_at": "2019-10-21T18:26:24Z",
+      "achievement_id": 3
+    },
+    {
+      "achieved_at": "2019-10-11T15:51:55Z",
+      "achievement_id": 80
+    },
+    {
+      "achieved_at": "2019-10-03T19:11:00Z",
+      "achievement_id": 132
+    },
+    {
+      "achieved_at": "2019-10-03T18:31:31Z",
+      "achievement_id": 72
+    },
+    {
+      "achieved_at": "2019-10-03T18:25:37Z",
+      "achievement_id": 71
+    },
+    {
+      "achieved_at": "2019-10-03T18:12:31Z",
+      "achievement_id": 79
+    },
+    {
+      "achieved_at": "2019-09-27T17:18:03Z",
+      "achievement_id": 66
+    },
+    {
+      "achieved_at": "2019-09-27T17:18:02Z",
+      "achievement_id": 1
+    },
+    {
+      "achieved_at": "2019-09-21T10:37:51Z",
+      "achievement_id": 119
+    },
+    {
+      "achieved_at": "2019-09-18T12:50:37Z",
+      "achievement_id": 124
+    },
+    {
+      "achieved_at": "2019-09-16T16:40:14Z",
+      "achievement_id": 123
+    },
+    {
+      "achieved_at": "2019-07-06T09:36:28Z",
+      "achievement_id": 176
+    },
+    {
+      "achieved_at": "2019-07-03T18:55:52Z",
+      "achievement_id": 59
+    },
+    {
+      "achieved_at": "2019-07-02T14:51:16Z",
+      "achievement_id": 65
+    },
+    {
+      "achieved_at": "2019-06-29T18:45:16Z",
+      "achievement_id": 127
+    },
+    {
+      "achieved_at": "2019-06-22T22:41:48Z",
+      "achievement_id": 58
+    },
+    {
+      "achieved_at": "2019-06-20T13:01:24Z",
+      "achievement_id": 128
+    },
+    {
+      "achieved_at": "2019-06-18T15:21:31Z",
+      "achievement_id": 64
+    },
+    {
+      "achieved_at": "2019-06-17T14:13:11Z",
+      "achievement_id": 63
+    },
+    {
+      "achieved_at": "2019-06-17T13:47:32Z",
+      "achievement_id": 55
+    },
+    {
+      "achieved_at": "2019-06-16T16:09:22Z",
+      "achievement_id": 57
+    },
+    {
+      "achieved_at": "2019-06-16T16:03:55Z",
+      "achievement_id": 56
+    }
+  ],
+  "rank_history": {
+    "mode": "osu",
+    "data": [
+      13314,
+      13329,
+      13340,
+      13348,
+      13357,
+      13369,
+      13378,
+      13394,
+      13402,
+      13416,
+      13426,
+      13435,
+      13446,
+      13457,
+      13466,
+      13485,
+      13499,
+      13511,
+      13528,
+      13547,
+      13556,
+      13567,
+      13586,
+      13594,
+      13607,
+      13610,
+      13621,
+      13634,
+      13641,
+      13655,
+      13666,
+      13677,
+      13686,
+      13697,
+      13707,
+      13724,
+      13735,
+      13746,
+      13752,
+      13764,
+      13781,
+      13792,
+      13806,
+      13816,
+      13829,
+      13839,
+      13854,
+      13866,
+      13885,
+      13898,
+      13892,
+      13908,
+      13924,
+      13941,
+      13954,
+      13977,
+      13990,
+      14002,
+      14017,
+      14029,
+      14046,
+      11711,
+      11732,
+      11747,
+      11765,
+      11774,
+      11779,
+      11792,
+      11803,
+      11808,
+      11817,
+      11828,
+      11835,
+      11846,
+      11852,
+      11860,
+      11862,
+      11876,
+      11886,
+      11901,
+      11911,
+      11919,
+      11929,
+      11931,
+      11943,
+      11951,
+      11957,
+      11957,
+      11964,
+      11965
+    ]
+  },
+  "rankHistory": {
+    "mode": "osu",
+    "data": [
+      13314,
+      13329,
+      13340,
+      13348,
+      13357,
+      13369,
+      13378,
+      13394,
+      13402,
+      13416,
+      13426,
+      13435,
+      13446,
+      13457,
+      13466,
+      13485,
+      13499,
+      13511,
+      13528,
+      13547,
+      13556,
+      13567,
+      13586,
+      13594,
+      13607,
+      13610,
+      13621,
+      13634,
+      13641,
+      13655,
+      13666,
+      13677,
+      13686,
+      13697,
+      13707,
+      13724,
+      13735,
+      13746,
+      13752,
+      13764,
+      13781,
+      13792,
+      13806,
+      13816,
+      13829,
+      13839,
+      13854,
+      13866,
+      13885,
+      13898,
+      13892,
+      13908,
+      13924,
+      13941,
+      13954,
+      13977,
+      13990,
+      14002,
+      14017,
+      14029,
+      14046,
+      11711,
+      11732,
+      11747,
+      11765,
+      11774,
+      11779,
+      11792,
+      11803,
+      11808,
+      11817,
+      11828,
+      11835,
+      11846,
+      11852,
+      11860,
+      11862,
+      11876,
+      11886,
+      11901,
+      11911,
+      11919,
+      11929,
+      11931,
+      11943,
+      11951,
+      11957,
+      11957,
+      11964,
+      11965
+    ]
+  },
+  "ranked_and_approved_beatmapset_count": 0,
+  "unranked_beatmapset_count": 0
+}

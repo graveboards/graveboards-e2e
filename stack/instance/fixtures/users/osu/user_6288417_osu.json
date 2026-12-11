@@ -1,0 +1,1223 @@
+{
+  "avatar_url": "https://a.ppy.sh/6288417?1705757173.png",
+  "country_code": "US",
+  "default_group": "default",
+  "id": 6288417,
+  "is_active": false,
+  "is_bot": false,
+  "is_deleted": false,
+  "is_online": false,
+  "is_supporter": false,
+  "last_visit": "2026-06-21T23:56:40+00:00",
+  "pm_friends_only": false,
+  "profile_colour": null,
+  "username": "Xoloitzcuintli",
+  "cover_url": "https://assets.ppy.sh/user-cover-presets/8/eda177e3c4eb0889e24f58c454af47708b0acd612bff984f6ac295e8427681c5.jpeg",
+  "discord": null,
+  "has_supported": true,
+  "interests": null,
+  "join_date": "2015-04-07T21:54:09+00:00",
+  "location": null,
+  "max_blocks": 100,
+  "max_friends": 500,
+  "occupation": "hi",
+  "playmode": "fruits",
+  "playstyle": [
+    "mouse",
+    "keyboard"
+  ],
+  "post_count": 1,
+  "profile_hue": null,
+  "profile_order": [
+    "me",
+    "medals",
+    "top_ranks",
+    "historical",
+    "beatmaps",
+    "kudosu",
+    "recent_activity"
+  ],
+  "title": null,
+  "title_url": null,
+  "twitter": null,
+  "website": null,
+  "country": {
+    "code": "US",
+    "name": "United States"
+  },
+  "cover": {
+    "custom_url": null,
+    "url": "https://assets.ppy.sh/user-cover-presets/8/eda177e3c4eb0889e24f58c454af47708b0acd612bff984f6ac295e8427681c5.jpeg",
+    "id": "8"
+  },
+  "kudosu": {
+    "available": 0,
+    "total": 0
+  },
+  "account_history": [],
+  "active_tournament_banner": null,
+  "active_tournament_banners": [],
+  "badges": [],
+  "beatmap_playcounts_count": 2011,
+  "comments_count": 16,
+  "current_season_stats": null,
+  "current_user_attributes": null,
+  "daily_challenge_user_stats": {
+    "daily_streak_best": 0,
+    "daily_streak_current": 0,
+    "last_update": "2000-01-01T00:00:00+00:00",
+    "last_weekly_streak": "2000-01-01T00:00:00+00:00",
+    "playcount": 0,
+    "top_10p_placements": 0,
+    "top_50p_placements": 0,
+    "user_id": 6288417,
+    "weekly_streak_best": 0,
+    "weekly_streak_current": 0
+  },
+  "favourite_beatmapset_count": 100,
+  "follower_count": 20,
+  "graveyard_beatmapset_count": 3,
+  "groups": [],
+  "guest_beatmapset_count": 0,
+  "loved_beatmapset_count": 0,
+  "mapping_follower_count": 0,
+  "matchmaking_stats": [
+    {
+      "first_placements": 0,
+      "is_rating_provisional": true,
+      "plays": 1,
+      "pool_id": 38,
+      "rank": 53820,
+      "rank_percent": 0.42683458771839383,
+      "rating": 1277,
+      "total_points": 0,
+      "user_id": 6288417,
+      "pool": {
+        "active": true,
+        "id": 38,
+        "name": "RP: Season 0",
+        "ruleset_id": 0,
+        "type": "ranked_play",
+        "variant_id": 0
+      }
+    }
+  ],
+  "monthly_playcounts": [
+    {
+      "start_date": "2015-04-01",
+      "count": 1173
+    },
+    {
+      "start_date": "2015-05-01",
+      "count": 1142
+    },
+    {
+      "start_date": "2015-06-01",
+      "count": 695
+    },
+    {
+      "start_date": "2015-07-01",
+      "count": 1111
+    },
+    {
+      "start_date": "2015-08-01",
+      "count": 864
+    },
+    {
+      "start_date": "2015-09-01",
+      "count": 693
+    },
+    {
+      "start_date": "2015-10-01",
+      "count": 385
+    },
+    {
+      "start_date": "2015-11-01",
+      "count": 350
+    },
+    {
+      "start_date": "2015-12-01",
+      "count": 583
+    },
+    {
+      "start_date": "2016-01-01",
+      "count": 402
+    },
+    {
+      "start_date": "2016-02-01",
+      "count": 155
+    },
+    {
+      "start_date": "2016-03-01",
+      "count": 101
+    },
+    {
+      "start_date": "2016-04-01",
+      "count": 87
+    },
+    {
+      "start_date": "2016-05-01",
+      "count": 139
+    },
+    {
+      "start_date": "2016-06-01",
+      "count": 113
+    },
+    {
+      "start_date": "2016-07-01",
+      "count": 59
+    },
+    {
+      "start_date": "2016-08-01",
+      "count": 489
+    },
+    {
+      "start_date": "2016-09-01",
+      "count": 625
+    },
+    {
+      "start_date": "2016-10-01",
+      "count": 535
+    },
+    {
+      "start_date": "2016-11-01",
+      "count": 356
+    },
+    {
+      "start_date": "2016-12-01",
+      "count": 331
+    },
+    {
+      "start_date": "2017-01-01",
+      "count": 311
+    },
+    {
+      "start_date": "2017-02-01",
+      "count": 1060
+    },
+    {
+      "start_date": "2017-03-01",
+      "count": 605
+    },
+    {
+      "start_date": "2017-04-01",
+      "count": 441
+    },
+    {
+      "start_date": "2017-05-01",
+      "count": 272
+    },
+    {
+      "start_date": "2017-06-01",
+      "count": 241
+    },
+    {
+      "start_date": "2017-07-01",
+      "count": 247
+    },
+    {
+      "start_date": "2017-08-01",
+      "count": 252
+    },
+    {
+      "start_date": "2017-09-01",
+      "count": 239
+    },
+    {
+      "start_date": "2017-10-01",
+      "count": 53
+    },
+    {
+      "start_date": "2017-11-01",
+      "count": 57
+    },
+    {
+      "start_date": "2017-12-01",
+      "count": 223
+    },
+    {
+      "start_date": "2018-01-01",
+      "count": 102
+    },
+    {
+      "start_date": "2018-02-01",
+      "count": 62
+    },
+    {
+      "start_date": "2018-03-01",
+      "count": 105
+    },
+    {
+      "start_date": "2018-04-01",
+      "count": 164
+    },
+    {
+      "start_date": "2018-05-01",
+      "count": 10
+    },
+    {
+      "start_date": "2018-06-01",
+      "count": 11
+    },
+    {
+      "start_date": "2018-07-01",
+      "count": 250
+    },
+    {
+      "start_date": "2018-08-01",
+      "count": 482
+    },
+    {
+      "start_date": "2018-09-01",
+      "count": 117
+    },
+    {
+      "start_date": "2018-10-01",
+      "count": 118
+    },
+    {
+      "start_date": "2018-11-01",
+      "count": 15
+    },
+    {
+      "start_date": "2018-12-01",
+      "count": 144
+    },
+    {
+      "start_date": "2019-01-01",
+      "count": 177
+    },
+    {
+      "start_date": "2019-02-01",
+      "count": 93
+    },
+    {
+      "start_date": "2019-03-01",
+      "count": 88
+    },
+    {
+      "start_date": "2019-04-01",
+      "count": 78
+    },
+    {
+      "start_date": "2019-05-01",
+      "count": 38
+    },
+    {
+      "start_date": "2019-06-01",
+      "count": 62
+    },
+    {
+      "start_date": "2019-07-01",
+      "count": 89
+    },
+    {
+      "start_date": "2019-08-01",
+      "count": 62
+    },
+    {
+      "start_date": "2019-09-01",
+      "count": 6
+    },
+    {
+      "start_date": "2020-01-01",
+      "count": 32
+    },
+    {
+      "start_date": "2020-02-01",
+      "count": 88
+    },
+    {
+      "start_date": "2020-03-01",
+      "count": 626
+    },
+    {
+      "start_date": "2020-04-01",
+      "count": 100
+    },
+    {
+      "start_date": "2020-05-01",
+      "count": 232
+    },
+    {
+      "start_date": "2020-06-01",
+      "count": 134
+    },
+    {
+      "start_date": "2020-07-01",
+      "count": 30
+    },
+    {
+      "start_date": "2020-09-01",
+      "count": 68
+    },
+    {
+      "start_date": "2020-10-01",
+      "count": 129
+    },
+    {
+      "start_date": "2020-11-01",
+      "count": 291
+    },
+    {
+      "start_date": "2020-12-01",
+      "count": 67
+    },
+    {
+      "start_date": "2021-01-01",
+      "count": 42
+    },
+    {
+      "start_date": "2021-02-01",
+      "count": 6
+    },
+    {
+      "start_date": "2021-03-01",
+      "count": 1
+    },
+    {
+      "start_date": "2021-04-01",
+      "count": 40
+    },
+    {
+      "start_date": "2021-05-01",
+      "count": 9
+    },
+    {
+      "start_date": "2021-06-01",
+      "count": 21
+    },
+    {
+      "start_date": "2021-07-01",
+      "count": 41
+    },
+    {
+      "start_date": "2021-08-01",
+      "count": 72
+    },
+    {
+      "start_date": "2021-09-01",
+      "count": 90
+    },
+    {
+      "start_date": "2021-10-01",
+      "count": 168
+    },
+    {
+      "start_date": "2021-11-01",
+      "count": 152
+    },
+    {
+      "start_date": "2021-12-01",
+      "count": 174
+    },
+    {
+      "start_date": "2022-01-01",
+      "count": 61
+    },
+    {
+      "start_date": "2022-02-01",
+      "count": 188
+    },
+    {
+      "start_date": "2022-03-01",
+      "count": 32
+    },
+    {
+      "start_date": "2022-04-01",
+      "count": 25
+    },
+    {
+      "start_date": "2022-05-01",
+      "count": 24
+    },
+    {
+      "start_date": "2022-06-01",
+      "count": 21
+    },
+    {
+      "start_date": "2022-08-01",
+      "count": 190
+    },
+    {
+      "start_date": "2022-09-01",
+      "count": 258
+    },
+    {
+      "start_date": "2022-10-01",
+      "count": 117
+    },
+    {
+      "start_date": "2022-11-01",
+      "count": 90
+    },
+    {
+      "start_date": "2022-12-01",
+      "count": 35
+    },
+    {
+      "start_date": "2023-01-01",
+      "count": 54
+    },
+    {
+      "start_date": "2023-02-01",
+      "count": 12
+    },
+    {
+      "start_date": "2024-01-01",
+      "count": 544
+    },
+    {
+      "start_date": "2024-02-01",
+      "count": 415
+    },
+    {
+      "start_date": "2024-03-01",
+      "count": 202
+    },
+    {
+      "start_date": "2024-04-01",
+      "count": 154
+    },
+    {
+      "start_date": "2024-05-01",
+      "count": 211
+    },
+    {
+      "start_date": "2024-06-01",
+      "count": 62
+    },
+    {
+      "start_date": "2024-07-01",
+      "count": 50
+    },
+    {
+      "start_date": "2024-08-01",
+      "count": 46
+    },
+    {
+      "start_date": "2024-09-01",
+      "count": 44
+    },
+    {
+      "start_date": "2024-10-01",
+      "count": 18
+    },
+    {
+      "start_date": "2024-11-01",
+      "count": 96
+    },
+    {
+      "start_date": "2024-12-01",
+      "count": 17
+    },
+    {
+      "start_date": "2025-01-01",
+      "count": 16
+    },
+    {
+      "start_date": "2025-03-01",
+      "count": 14
+    },
+    {
+      "start_date": "2025-04-01",
+      "count": 15
+    },
+    {
+      "start_date": "2025-05-01",
+      "count": 18
+    },
+    {
+      "start_date": "2025-06-01",
+      "count": 106
+    },
+    {
+      "start_date": "2025-07-01",
+      "count": 115
+    },
+    {
+      "start_date": "2025-08-01",
+      "count": 28
+    },
+    {
+      "start_date": "2025-09-01",
+      "count": 56
+    },
+    {
+      "start_date": "2025-10-01",
+      "count": 202
+    },
+    {
+      "start_date": "2025-11-01",
+      "count": 138
+    },
+    {
+      "start_date": "2026-01-01",
+      "count": 5
+    },
+    {
+      "start_date": "2026-04-01",
+      "count": 6
+    },
+    {
+      "start_date": "2026-05-01",
+      "count": 89
+    },
+    {
+      "start_date": "2026-06-01",
+      "count": 24
+    }
+  ],
+  "nominated_beatmapset_count": 0,
+  "page": {
+    "html": "<div class='bbcode bbcode--profile-page'>hi</div>",
+    "raw": "hi"
+  },
+  "pending_beatmapset_count": 0,
+  "previous_usernames": [
+    "Okamiwolf144"
+  ],
+  "rank_highest": {
+    "rank": 81491,
+    "updated_at": "2019-02-15T13:59:37Z"
+  },
+  "ranked_beatmapset_count": 0,
+  "replays_watched_counts": [
+    {
+      "start_date": "2017-09-01",
+      "count": 1
+    },
+    {
+      "start_date": "2017-10-01",
+      "count": 1
+    },
+    {
+      "start_date": "2018-01-01",
+      "count": 1
+    },
+    {
+      "start_date": "2018-02-01",
+      "count": 1
+    },
+    {
+      "start_date": "2020-10-01",
+      "count": 1
+    }
+  ],
+  "scores_best_count": 200,
+  "scores_first_count": 0,
+  "scores_pinned_count": 0,
+  "scores_recent_count": 0,
+  "statistics": {
+    "count_100": 397290,
+    "count_300": 2140960,
+    "count_50": 46665,
+    "count_miss": 161519,
+    "level": {
+      "current": 97,
+      "progress": 36
+    },
+    "global_rank": 250460,
+    "global_rank_percent": 0.09206713997837088,
+    "global_rank_exp": null,
+    "pp": 3242.58,
+    "pp_exp": 0,
+    "ranked_score": 2091846529,
+    "hit_accuracy": 95.9773,
+    "accuracy": 0.959773,
+    "play_count": 14426,
+    "play_time": 711315,
+    "total_score": 10620562920,
+    "total_hits": 2584915,
+    "maximum_combo": 2198,
+    "replays_watched_by_others": 0,
+    "is_ranked": true,
+    "grade_counts": {
+      "ss": 9,
+      "ssh": 4,
+      "s": 57,
+      "sh": 21,
+      "a": 289
+    },
+    "country_rank": 47785,
+    "rank": {
+      "country": 47785
+    }
+  },
+  "support_level": 0,
+  "team": null,
+  "user_achievements": [
+    {
+      "achieved_at": "2026-06-03T04:10:10Z",
+      "achievement_id": 328
+    },
+    {
+      "achieved_at": "2026-05-21T20:12:30Z",
+      "achievement_id": 354
+    },
+    {
+      "achieved_at": "2025-09-23T19:58:51Z",
+      "achievement_id": 339
+    },
+    {
+      "achieved_at": "2025-06-05T20:01:17Z",
+      "achievement_id": 268
+    },
+    {
+      "achieved_at": "2025-04-29T23:21:11Z",
+      "achievement_id": 61
+    },
+    {
+      "achieved_at": "2024-11-07T02:16:54Z",
+      "achievement_id": 51
+    },
+    {
+      "achieved_at": "2024-06-13T01:27:20Z",
+      "achievement_id": 38
+    },
+    {
+      "achieved_at": "2022-08-25T05:39:27Z",
+      "achievement_id": 272
+    },
+    {
+      "achieved_at": "2021-11-09T23:23:40Z",
+      "achievement_id": 98
+    },
+    {
+      "achieved_at": "2021-10-27T17:27:13Z",
+      "achievement_id": 32
+    },
+    {
+      "achieved_at": "2021-10-13T00:00:48Z",
+      "achievement_id": 75
+    },
+    {
+      "achieved_at": "2020-11-09T16:33:22Z",
+      "achievement_id": 84
+    },
+    {
+      "achieved_at": "2020-06-24T23:51:16Z",
+      "achievement_id": 83
+    },
+    {
+      "achieved_at": "2020-06-11T02:21:48Z",
+      "achievement_id": 168
+    },
+    {
+      "achieved_at": "2018-10-09T13:45:42Z",
+      "achievement_id": 67
+    },
+    {
+      "achieved_at": "2018-08-20T17:09:10Z",
+      "achievement_id": 104
+    },
+    {
+      "achieved_at": "2018-08-09T22:47:57Z",
+      "achievement_id": 82
+    },
+    {
+      "achieved_at": "2018-08-08T23:29:04Z",
+      "achievement_id": 178
+    },
+    {
+      "achieved_at": "2018-08-06T03:08:33Z",
+      "achievement_id": 23
+    },
+    {
+      "achieved_at": "2018-07-21T19:56:27Z",
+      "achievement_id": 176
+    },
+    {
+      "achieved_at": "2018-07-06T00:04:41Z",
+      "achievement_id": 177
+    },
+    {
+      "achieved_at": "2018-01-13T22:08:07Z",
+      "achievement_id": 77
+    },
+    {
+      "achieved_at": "2017-12-18T00:10:37Z",
+      "achievement_id": 95
+    },
+    {
+      "achieved_at": "2017-12-18T00:10:37Z",
+      "achievement_id": 71
+    },
+    {
+      "achieved_at": "2017-12-11T22:59:24Z",
+      "achievement_id": 97
+    },
+    {
+      "achieved_at": "2017-12-07T00:19:09Z",
+      "achievement_id": 111
+    },
+    {
+      "achieved_at": "2017-11-30T23:25:13Z",
+      "achievement_id": 112
+    },
+    {
+      "achieved_at": "2017-09-09T20:44:07Z",
+      "achievement_id": 74
+    },
+    {
+      "achieved_at": "2017-08-06T23:48:41Z",
+      "achievement_id": 96
+    },
+    {
+      "achieved_at": "2017-03-29T20:48:09Z",
+      "achievement_id": 5
+    },
+    {
+      "achieved_at": "2017-02-25T20:33:14Z",
+      "achievement_id": 113
+    },
+    {
+      "achieved_at": "2017-02-25T17:04:19Z",
+      "achievement_id": 47
+    },
+    {
+      "achieved_at": "2017-02-11T19:52:38Z",
+      "achievement_id": 4
+    },
+    {
+      "achieved_at": "2017-02-11T02:51:02Z",
+      "achievement_id": 128
+    },
+    {
+      "achieved_at": "2017-02-11T02:50:04Z",
+      "achievement_id": 131
+    },
+    {
+      "achieved_at": "2017-02-11T02:49:06Z",
+      "achievement_id": 119
+    },
+    {
+      "achieved_at": "2017-02-11T02:48:19Z",
+      "achievement_id": 120
+    },
+    {
+      "achieved_at": "2017-02-11T02:44:22Z",
+      "achievement_id": 44
+    },
+    {
+      "achieved_at": "2017-02-11T02:31:35Z",
+      "achievement_id": 135
+    },
+    {
+      "achieved_at": "2017-02-11T02:27:28Z",
+      "achievement_id": 136
+    },
+    {
+      "achieved_at": "2017-02-11T02:25:49Z",
+      "achievement_id": 137
+    },
+    {
+      "achieved_at": "2017-02-11T02:20:08Z",
+      "achievement_id": 139
+    },
+    {
+      "achieved_at": "2017-02-11T02:12:32Z",
+      "achievement_id": 140
+    },
+    {
+      "achieved_at": "2017-02-11T02:06:29Z",
+      "achievement_id": 141
+    },
+    {
+      "achieved_at": "2017-02-11T02:06:29Z",
+      "achievement_id": 125
+    },
+    {
+      "achieved_at": "2017-02-10T20:06:36Z",
+      "achievement_id": 147
+    },
+    {
+      "achieved_at": "2017-02-10T20:06:36Z",
+      "achievement_id": 138
+    },
+    {
+      "achieved_at": "2017-02-10T20:06:36Z",
+      "achievement_id": 15
+    },
+    {
+      "achieved_at": "2017-02-10T20:03:09Z",
+      "achievement_id": 148
+    },
+    {
+      "achieved_at": "2017-02-10T19:54:32Z",
+      "achievement_id": 150
+    },
+    {
+      "achieved_at": "2017-02-10T19:54:32Z",
+      "achievement_id": 63
+    },
+    {
+      "achieved_at": "2017-02-10T19:51:16Z",
+      "achievement_id": 151
+    },
+    {
+      "achieved_at": "2017-02-10T19:48:35Z",
+      "achievement_id": 152
+    },
+    {
+      "achieved_at": "2017-02-10T19:43:48Z",
+      "achievement_id": 153
+    },
+    {
+      "achieved_at": "2017-02-10T19:38:21Z",
+      "achievement_id": 154
+    },
+    {
+      "achieved_at": "2017-02-10T19:38:21Z",
+      "achievement_id": 64
+    },
+    {
+      "achieved_at": "2017-02-10T19:38:21Z",
+      "achievement_id": 56
+    },
+    {
+      "achieved_at": "2017-02-10T19:31:03Z",
+      "achievement_id": 157
+    },
+    {
+      "achieved_at": "2017-02-10T18:37:27Z",
+      "achievement_id": 158
+    },
+    {
+      "achieved_at": "2017-02-10T18:29:58Z",
+      "achievement_id": 160
+    },
+    {
+      "achieved_at": "2017-02-10T18:29:58Z",
+      "achievement_id": 66
+    },
+    {
+      "achieved_at": "2017-02-10T18:06:35Z",
+      "achievement_id": 134
+    },
+    {
+      "achieved_at": "2017-02-10T17:37:22Z",
+      "achievement_id": 156
+    },
+    {
+      "achieved_at": "2017-02-10T17:37:22Z",
+      "achievement_id": 132
+    },
+    {
+      "achieved_at": "2017-02-08T23:06:36Z",
+      "achievement_id": 65
+    },
+    {
+      "achieved_at": "2017-01-05T00:22:46Z",
+      "achievement_id": 90
+    },
+    {
+      "achieved_at": "2016-12-29T02:16:09Z",
+      "achievement_id": 103
+    },
+    {
+      "achieved_at": "2016-12-29T02:16:09Z",
+      "achievement_id": 79
+    },
+    {
+      "achieved_at": "2016-12-17T21:36:20Z",
+      "achievement_id": 80
+    },
+    {
+      "achieved_at": "2016-12-17T21:15:01Z",
+      "achievement_id": 81
+    },
+    {
+      "achieved_at": "2016-12-04T20:37:24Z",
+      "achievement_id": 87
+    },
+    {
+      "achieved_at": "2016-11-26T17:26:55Z",
+      "achievement_id": 123
+    },
+    {
+      "achieved_at": "2016-10-31T00:41:21Z",
+      "achievement_id": 126
+    },
+    {
+      "achieved_at": "2016-10-30T21:46:36Z",
+      "achievement_id": 73
+    },
+    {
+      "achieved_at": "2016-10-30T21:06:44Z",
+      "achievement_id": 50
+    },
+    {
+      "achieved_at": "2016-10-30T20:53:42Z",
+      "achievement_id": 72
+    },
+    {
+      "achieved_at": "2016-10-29T18:34:56Z",
+      "achievement_id": 57
+    },
+    {
+      "achieved_at": "2016-10-18T13:09:44Z",
+      "achievement_id": 89
+    },
+    {
+      "achieved_at": "2016-10-17T22:57:51Z",
+      "achievement_id": 122
+    },
+    {
+      "achieved_at": "2016-10-15T15:54:35Z",
+      "achievement_id": 121
+    },
+    {
+      "achieved_at": "2016-10-15T15:54:35Z",
+      "achievement_id": 55
+    },
+    {
+      "achieved_at": "2016-08-22T20:13:58Z",
+      "achievement_id": 60
+    },
+    {
+      "achieved_at": "2016-08-02T21:49:24Z",
+      "achievement_id": 127
+    },
+    {
+      "achieved_at": "2016-08-02T21:39:33Z",
+      "achievement_id": 124
+    },
+    {
+      "achieved_at": "2016-08-02T21:39:33Z",
+      "achievement_id": 54
+    },
+    {
+      "achieved_at": "2016-08-02T02:43:16Z",
+      "achievement_id": 88
+    },
+    {
+      "achieved_at": "2016-05-09T20:44:13Z",
+      "achievement_id": 58
+    },
+    {
+      "achieved_at": "2016-05-09T20:37:56Z",
+      "achievement_id": 59
+    },
+    {
+      "achieved_at": "2015-10-28T20:32:17Z",
+      "achievement_id": 20
+    },
+    {
+      "achieved_at": "2015-09-20T02:32:04Z",
+      "achievement_id": 31
+    },
+    {
+      "achieved_at": "2015-08-14T13:08:13Z",
+      "achievement_id": 3
+    },
+    {
+      "achieved_at": "2015-05-20T23:05:09Z",
+      "achievement_id": 46
+    },
+    {
+      "achieved_at": "2015-05-18T01:04:41Z",
+      "achievement_id": 1
+    },
+    {
+      "achieved_at": "2015-04-26T20:17:46Z",
+      "achievement_id": 13
+    },
+    {
+      "achieved_at": "2015-04-17T18:46:06Z",
+      "achievement_id": 39
+    }
+  ],
+  "rank_history": {
+    "mode": "osu",
+    "data": [
+      260017,
+      260175,
+      260342,
+      260481,
+      260613,
+      260733,
+      260884,
+      261027,
+      261189,
+      261363,
+      261537,
+      261683,
+      261820,
+      261920,
+      262627,
+      262780,
+      262952,
+      263117,
+      263265,
+      263387,
+      263529,
+      263675,
+      263835,
+      264007,
+      264150,
+      264289,
+      264448,
+      264600,
+      264757,
+      264936,
+      265093,
+      265247,
+      265384,
+      265551,
+      265716,
+      265857,
+      266002,
+      266184,
+      266330,
+      266517,
+      266685,
+      266858,
+      267050,
+      267234,
+      267407,
+      267538,
+      267718,
+      267900,
+      268054,
+      268244,
+      268392,
+      268558,
+      268714,
+      268855,
+      269028,
+      269184,
+      269341,
+      269516,
+      269690,
+      269855,
+      270018,
+      244617,
+      244904,
+      245170,
+      245421,
+      245675,
+      245900,
+      246146,
+      246358,
+      246596,
+      246796,
+      246986,
+      247166,
+      247373,
+      247550,
+      247789,
+      248010,
+      248233,
+      248430,
+      248634,
+      248846,
+      249031,
+      249235,
+      249484,
+      249696,
+      249902,
+      250085,
+      250274,
+      250460,
+      250460
+    ]
+  },
+  "rankHistory": {
+    "mode": "osu",
+    "data": [
+      260017,
+      260175,
+      260342,
+      260481,
+      260613,
+      260733,
+      260884,
+      261027,
+      261189,
+      261363,
+      261537,
+      261683,
+      261820,
+      261920,
+      262627,
+      262780,
+      262952,
+      263117,
+      263265,
+      263387,
+      263529,
+      263675,
+      263835,
+      264007,
+      264150,
+      264289,
+      264448,
+      264600,
+      264757,
+      264936,
+      265093,
+      265247,
+      265384,
+      265551,
+      265716,
+      265857,
+      266002,
+      266184,
+      266330,
+      266517,
+      266685,
+      266858,
+      267050,
+      267234,
+      267407,
+      267538,
+      267718,
+      267900,
+      268054,
+      268244,
+      268392,
+      268558,
+      268714,
+      268855,
+      269028,
+      269184,
+      269341,
+      269516,
+      269690,
+      269855,
+      270018,
+      244617,
+      244904,
+      245170,
+      245421,
+      245675,
+      245900,
+      246146,
+      246358,
+      246596,
+      246796,
+      246986,
+      247166,
+      247373,
+      247550,
+      247789,
+      248010,
+      248233,
+      248430,
+      248634,
+      248846,
+      249031,
+      249235,
+      249484,
+      249696,
+      249902,
+      250085,
+      250274,
+      250460,
+      250460
+    ]
+  },
+  "ranked_and_approved_beatmapset_count": 0,
+  "unranked_beatmapset_count": 0
+}

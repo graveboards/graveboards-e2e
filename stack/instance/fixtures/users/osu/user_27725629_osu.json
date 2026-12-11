@@ -1,0 +1,816 @@
+{
+  "avatar_url": "https://a.ppy.sh/27725629?1782522412.jpeg",
+  "country_code": "UA",
+  "default_group": "default",
+  "id": 27725629,
+  "is_active": true,
+  "is_bot": false,
+  "is_deleted": false,
+  "is_online": false,
+  "is_supporter": false,
+  "last_visit": "2026-08-07T20:43:17+00:00",
+  "pm_friends_only": false,
+  "profile_colour": null,
+  "username": "ErfaniUs",
+  "cover_url": "https://assets.ppy.sh/user-profile-covers/27725629/4cfc36ea56d90727b95100cda5e73680dd1d4eaa510f2d7da7eee9cada5f61d5.jpeg",
+  "discord": "erfanius",
+  "has_supported": true,
+  "interests": "CS2, makazze",
+  "join_date": "2021-12-14T15:57:30+00:00",
+  "location": "Crimea",
+  "max_blocks": 100,
+  "max_friends": 500,
+  "occupation": "Student",
+  "playmode": "osu",
+  "playstyle": [
+    "mouse",
+    "tablet"
+  ],
+  "post_count": 18,
+  "profile_hue": 169,
+  "profile_order": [
+    "me",
+    "kudosu",
+    "recent_activity",
+    "beatmaps",
+    "top_ranks",
+    "medals",
+    "historical"
+  ],
+  "title": null,
+  "title_url": null,
+  "twitter": null,
+  "website": "https://steamcommunity.com/profiles/76561199475755549/",
+  "country": {
+    "code": "UA",
+    "name": "Ukraine"
+  },
+  "cover": {
+    "custom_url": "https://assets.ppy.sh/user-profile-covers/27725629/4cfc36ea56d90727b95100cda5e73680dd1d4eaa510f2d7da7eee9cada5f61d5.jpeg",
+    "url": "https://assets.ppy.sh/user-profile-covers/27725629/4cfc36ea56d90727b95100cda5e73680dd1d4eaa510f2d7da7eee9cada5f61d5.jpeg",
+    "id": null
+  },
+  "kudosu": {
+    "available": 200,
+    "total": 200
+  },
+  "account_history": [],
+  "active_tournament_banner": null,
+  "active_tournament_banners": [],
+  "badges": [],
+  "beatmap_playcounts_count": 3996,
+  "comments_count": 228,
+  "current_season_stats": null,
+  "current_user_attributes": null,
+  "daily_challenge_user_stats": {
+    "daily_streak_best": 0,
+    "daily_streak_current": 0,
+    "last_update": "2000-01-01T00:00:00+00:00",
+    "last_weekly_streak": "2000-01-01T00:00:00+00:00",
+    "playcount": 0,
+    "top_10p_placements": 0,
+    "top_50p_placements": 0,
+    "user_id": 27725629,
+    "weekly_streak_best": 0,
+    "weekly_streak_current": 0
+  },
+  "favourite_beatmapset_count": 106,
+  "follower_count": 84,
+  "graveyard_beatmapset_count": 59,
+  "groups": [],
+  "guest_beatmapset_count": 6,
+  "loved_beatmapset_count": 0,
+  "mapping_follower_count": 20,
+  "matchmaking_stats": [
+    {
+      "first_placements": 6,
+      "is_rating_provisional": true,
+      "plays": 14,
+      "pool_id": 38,
+      "rank": 65820,
+      "rank_percent": 0.521991530128317,
+      "rating": 1202,
+      "total_points": 0,
+      "user_id": 27725629,
+      "pool": {
+        "active": true,
+        "id": 38,
+        "name": "RP: Season 0",
+        "ruleset_id": 0,
+        "type": "ranked_play",
+        "variant_id": 0
+      }
+    }
+  ],
+  "monthly_playcounts": [
+    {
+      "start_date": "2021-12-01",
+      "count": 73
+    },
+    {
+      "start_date": "2022-07-01",
+      "count": 272
+    },
+    {
+      "start_date": "2023-02-01",
+      "count": 1131
+    },
+    {
+      "start_date": "2023-03-01",
+      "count": 9
+    },
+    {
+      "start_date": "2023-04-01",
+      "count": 2099
+    },
+    {
+      "start_date": "2023-05-01",
+      "count": 12796
+    },
+    {
+      "start_date": "2023-06-01",
+      "count": 11243
+    },
+    {
+      "start_date": "2023-07-01",
+      "count": 7363
+    },
+    {
+      "start_date": "2023-08-01",
+      "count": 8322
+    },
+    {
+      "start_date": "2023-09-01",
+      "count": 9126
+    },
+    {
+      "start_date": "2023-10-01",
+      "count": 4050
+    },
+    {
+      "start_date": "2023-11-01",
+      "count": 1114
+    },
+    {
+      "start_date": "2023-12-01",
+      "count": 1122
+    },
+    {
+      "start_date": "2024-01-01",
+      "count": 1886
+    },
+    {
+      "start_date": "2024-02-01",
+      "count": 3500
+    },
+    {
+      "start_date": "2024-03-01",
+      "count": 3588
+    },
+    {
+      "start_date": "2024-04-01",
+      "count": 3667
+    },
+    {
+      "start_date": "2024-05-01",
+      "count": 778
+    },
+    {
+      "start_date": "2024-06-01",
+      "count": 18
+    },
+    {
+      "start_date": "2024-07-01",
+      "count": 2003
+    },
+    {
+      "start_date": "2024-08-01",
+      "count": 620
+    },
+    {
+      "start_date": "2024-09-01",
+      "count": 493
+    },
+    {
+      "start_date": "2024-10-01",
+      "count": 80
+    },
+    {
+      "start_date": "2024-11-01",
+      "count": 50
+    },
+    {
+      "start_date": "2024-12-01",
+      "count": 36
+    },
+    {
+      "start_date": "2025-01-01",
+      "count": 3
+    },
+    {
+      "start_date": "2025-02-01",
+      "count": 17
+    },
+    {
+      "start_date": "2025-03-01",
+      "count": 181
+    },
+    {
+      "start_date": "2025-04-01",
+      "count": 652
+    },
+    {
+      "start_date": "2025-05-01",
+      "count": 498
+    },
+    {
+      "start_date": "2025-06-01",
+      "count": 71
+    },
+    {
+      "start_date": "2025-07-01",
+      "count": 132
+    },
+    {
+      "start_date": "2025-08-01",
+      "count": 168
+    },
+    {
+      "start_date": "2025-09-01",
+      "count": 63
+    },
+    {
+      "start_date": "2025-10-01",
+      "count": 1497
+    },
+    {
+      "start_date": "2025-11-01",
+      "count": 88
+    },
+    {
+      "start_date": "2025-12-01",
+      "count": 272
+    },
+    {
+      "start_date": "2026-01-01",
+      "count": 1028
+    },
+    {
+      "start_date": "2026-02-01",
+      "count": 756
+    },
+    {
+      "start_date": "2026-03-01",
+      "count": 242
+    },
+    {
+      "start_date": "2026-04-01",
+      "count": 115
+    },
+    {
+      "start_date": "2026-05-01",
+      "count": 99
+    },
+    {
+      "start_date": "2026-06-01",
+      "count": 95
+    },
+    {
+      "start_date": "2026-07-01",
+      "count": 8
+    },
+    {
+      "start_date": "2026-08-01",
+      "count": 3
+    }
+  ],
+  "nominated_beatmapset_count": 0,
+  "page": {
+    "html": "<div class='bbcode bbcode--profile-page'>\u0437\u0430\u0432\u0442\u0440\u0430 \u044f \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u044e\u0441\u044c \u043d\u0430 \u0444\u0435\u0439\u0441\u0438\u0442<br /><br />If you want to get a mutual, dm me<br /><br />gd closed <br /><br />maximum song length 2:00<br /><br />I'll take if I like the song<br /><br />ex or ins<br /><br />I'm also open to modding generic/aim sets (not aimslop)<br /><br />req: <a href=\"https://osumod.com/ErfaniUs/request\" rel=\"nofollow\">https://osumod.com/ErfaniUs/request</a><br /><br />log: <a href=\"https://osumod.com/ErfaniUs\" rel=\"nofollow\">https://osumod.com/ErfaniUs</a><br /><br />fav mappers: Smoke, kolman, killian, KeyWee, Nevo, Asahina Oleshev, Reform, Plasma, Kuki1537, craxtz, Tylerderp, sstari, HakuYT<br /><br />best male voice: hitorie, BLUE ENCOUNT, Kankaku Piero, mafumafu, Imperial Circus Dead Decadence, THE ORAL CIGARETTES, 9mm Parabellum Bullet, Sou, PEOPLE 1, QUEEN BEE, FUNKIST<br /><br />best female voice: MYTH &amp; ROID, Ryokuoushoku Shakai, yanaginagi, isui, ZUTOMAYO, Wakeshima Kanon, Shiyui, DAZBEE, AiNA THE END, tayori<br /><br />I map in a simple style and simple style with non-standard sliders<br /><br />to do: <a href=\"https://osu.ppy.sh/beatmapsets/2596946#osu/5802588\">beatmapsets/2596946#osu/5802588</a><br /><br />I plan to map: <br />Akiyama Uni - Azakeri no Yuugi (2*-6,7*) <a href=\"https://osu.ppy.sh/beatmapsets/2537508#osu/5615127\">beatmapsets/2537508#osu/5615127</a><br />Akiyama Uni - Odoru Mizushibuki (2*-7*)<br />Akiyama Uni - Kanjou no Matenrou ~ Cosmic Mind (2*-6,6*)<br />Akiyama Uni - Niiru Renka Chou ~ Ancients (2*-6*) <br />Lind Erebros - Volcano (2*-6,6*) <a href=\"https://youtu.be/ZBoIF1zl55g?si=Aou5fdyTfTOsXxKm\" rel=\"nofollow\">https://youtu.be/ZBoIF1zl55g?si=Aou5fdyTfTOsXxKm</a><br />Lind Erebros - Ships Graveyard (2*-6,6*) <a href=\"https://youtu.be/7UOYuLakcYw?si=PM_bDp95m_8ulFfr\" rel=\"nofollow\">https://youtu.be/7UOYuLakcYw?si=PM_bDp95m_8ulFfr</a><br />Lind Erebros - The Battlefield Flowers (2*-7*) <a href=\"https://youtu.be/5mX3k4o-wUc?si=EN9vXEgPWVWs1Fy2\" rel=\"nofollow\">https://youtu.be/5mX3k4o-wUc?si=EN9vXEgPWVWs1Fy2</a><br />Lind Erebros - Shadow Lady (2*-6*) <a href=\"https://youtu.be/xuAkgsaLOsg?si=6pHc1PumhExzAzLy\" rel=\"nofollow\">https://youtu.be/xuAkgsaLOsg?si=6pHc1PumhExzAzLy</a><br />Lind Erebros - Lesson In The Dark Room (2*-6*) <a href=\"https://youtu.be/ICOlkde1wz0?si=MnNYpr6HpUOpy7PZ\" rel=\"nofollow\">https://youtu.be/ICOlkde1wz0?si=MnNYpr6HpUOpy7PZ</a><br />Lind Erebros - Ninja In The Night (2*-5*) <a href=\"https://youtu.be/X1rx0ywBpqI?si=rqvPBl5oA_VYQ7if\" rel=\"nofollow\">https://youtu.be/X1rx0ywBpqI?si=rqvPBl5oA_VYQ7if</a><br /><br />GD is required for all sets</div>",
+    "raw": "\u0437\u0430\u0432\u0442\u0440\u0430 \u044f \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u044e\u0441\u044c \u043d\u0430 \u0444\u0435\u0439\u0441\u0438\u0442\n\nIf you want to get a mutual, dm me\n\ngd closed \n\nmaximum song length 2:00\n\nI'll take if I like the song\n\nex or ins\n\nI'm also open to modding generic/aim sets (not aimslop)\n\nreq: https://osumod.com/ErfaniUs/request\n\nlog: https://osumod.com/ErfaniUs\n\nfav mappers: Smoke, kolman, killian, KeyWee, Nevo, Asahina Oleshev, Reform, Plasma, Kuki1537, craxtz, Tylerderp, sstari, HakuYT\n\nbest male voice: hitorie, BLUE ENCOUNT, Kankaku Piero, mafumafu, Imperial Circus Dead Decadence, THE ORAL CIGARETTES, 9mm Parabellum Bullet, Sou, PEOPLE 1, QUEEN BEE, FUNKIST\n\nbest female voice: MYTH & ROID, Ryokuoushoku Shakai, yanaginagi, isui, ZUTOMAYO, Wakeshima Kanon, Shiyui, DAZBEE, AiNA THE END, tayori\n\nI map in a simple style and simple style with non-standard sliders\n\nto do: https://osu.ppy.sh/beatmapsets/2596946#osu/5802588\n\nI plan to map: \nAkiyama Uni - Azakeri no Yuugi (2*-6,7*) https://osu.ppy.sh/beatmapsets/2537508#osu/5615127\nAkiyama Uni - Odoru Mizushibuki (2*-7*)\nAkiyama Uni - Kanjou no Matenrou ~ Cosmic Mind (2*-6,6*)\nAkiyama Uni - Niiru Renka Chou ~ Ancients (2*-6*) \nLind Erebros - Volcano (2*-6,6*) https://youtu.be/ZBoIF1zl55g?si=Aou5fdyTfTOsXxKm\nLind Erebros - Ships Graveyard (2*-6,6*) https://youtu.be/7UOYuLakcYw?si=PM_bDp95m_8ulFfr\nLind Erebros - The Battlefield Flowers (2*-7*) https://youtu.be/5mX3k4o-wUc?si=EN9vXEgPWVWs1Fy2\nLind Erebros - Shadow Lady (2*-6*) https://youtu.be/xuAkgsaLOsg?si=6pHc1PumhExzAzLy\nLind Erebros - Lesson In The Dark Room (2*-6*) https://youtu.be/ICOlkde1wz0?si=MnNYpr6HpUOpy7PZ\nLind Erebros - Ninja In The Night (2*-5*) https://youtu.be/X1rx0ywBpqI?si=rqvPBl5oA_VYQ7if\n\nGD is required for all sets"
+  },
+  "pending_beatmapset_count": 4,
+  "previous_usernames": [
+    "xSay228"
+  ],
+  "rank_highest": {
+    "rank": 218111,
+    "updated_at": "2026-02-22T16:21:25Z"
+  },
+  "ranked_beatmapset_count": 6,
+  "replays_watched_counts": [
+    {
+      "start_date": "2023-04-01",
+      "count": 1
+    },
+    {
+      "start_date": "2023-07-01",
+      "count": 1
+    },
+    {
+      "start_date": "2023-08-01",
+      "count": 1
+    },
+    {
+      "start_date": "2023-10-01",
+      "count": 1
+    },
+    {
+      "start_date": "2023-11-01",
+      "count": 2
+    },
+    {
+      "start_date": "2023-12-01",
+      "count": 1
+    },
+    {
+      "start_date": "2024-08-01",
+      "count": 1
+    },
+    {
+      "start_date": "2024-09-01",
+      "count": 1
+    },
+    {
+      "start_date": "2025-04-01",
+      "count": 2
+    },
+    {
+      "start_date": "2025-07-01",
+      "count": 2
+    },
+    {
+      "start_date": "2025-10-01",
+      "count": 1
+    },
+    {
+      "start_date": "2026-06-01",
+      "count": 1
+    },
+    {
+      "start_date": "2026-07-01",
+      "count": 1
+    }
+  ],
+  "scores_best_count": 200,
+  "scores_first_count": 0,
+  "scores_pinned_count": 10,
+  "scores_recent_count": 0,
+  "statistics": {
+    "count_100": 739672,
+    "count_300": 5699688,
+    "count_50": 76087,
+    "count_miss": 320173,
+    "level": {
+      "current": 98,
+      "progress": 71
+    },
+    "global_rank": 230304,
+    "global_rank_percent": 0.08465795179101943,
+    "global_rank_exp": null,
+    "pp": 3408.44,
+    "pp_exp": 0,
+    "ranked_score": 2120673692,
+    "hit_accuracy": 97.7948,
+    "accuracy": 0.9779479999999999,
+    "play_count": 80949,
+    "play_time": 2060569,
+    "total_score": 16205863613,
+    "total_hits": 6515447,
+    "maximum_combo": 953,
+    "replays_watched_by_others": 13,
+    "is_ranked": true,
+    "grade_counts": {
+      "ss": 38,
+      "ssh": 11,
+      "s": 486,
+      "sh": 31,
+      "a": 959
+    },
+    "country_rank": 3786,
+    "rank": {
+      "country": 3786
+    }
+  },
+  "support_level": 0,
+  "team": {
+    "flag_url": "https://assets.ppy.sh/teams/flag/40146/a8d7b2e5abf4e4656e06a0042ebaf30c78a2f723fdc46626df55521a441b4988.jpeg",
+    "id": 40146,
+    "name": "GIGA PUPS",
+    "short_name": "gips"
+  },
+  "user_achievements": [
+    {
+      "achieved_at": "2025-10-25T22:57:03Z",
+      "achievement_id": 222
+    },
+    {
+      "achieved_at": "2025-10-17T12:36:47Z",
+      "achievement_id": 334
+    },
+    {
+      "achieved_at": "2025-04-19T13:27:39Z",
+      "achievement_id": 299
+    },
+    {
+      "achieved_at": "2024-03-06T22:25:13Z",
+      "achievement_id": 131
+    },
+    {
+      "achieved_at": "2023-10-21T18:18:37Z",
+      "achievement_id": 42
+    },
+    {
+      "achieved_at": "2023-10-19T15:26:14Z",
+      "achievement_id": 61
+    },
+    {
+      "achieved_at": "2023-10-12T12:19:32Z",
+      "achievement_id": 137
+    },
+    {
+      "achieved_at": "2023-09-17T16:39:50Z",
+      "achievement_id": 28
+    },
+    {
+      "achieved_at": "2023-08-24T15:02:32Z",
+      "achievement_id": 177
+    },
+    {
+      "achieved_at": "2023-08-16T17:52:40Z",
+      "achievement_id": 60
+    },
+    {
+      "achieved_at": "2023-08-15T16:27:51Z",
+      "achievement_id": 303
+    },
+    {
+      "achieved_at": "2023-08-12T14:40:02Z",
+      "achievement_id": 67
+    },
+    {
+      "achieved_at": "2023-08-10T21:40:32Z",
+      "achievement_id": 319
+    },
+    {
+      "achieved_at": "2023-07-10T10:16:44Z",
+      "achievement_id": 39
+    },
+    {
+      "achieved_at": "2023-06-20T17:43:24Z",
+      "achievement_id": 22
+    },
+    {
+      "achieved_at": "2023-06-19T16:58:51Z",
+      "achievement_id": 138
+    },
+    {
+      "achieved_at": "2023-06-13T22:56:43Z",
+      "achievement_id": 38
+    },
+    {
+      "achieved_at": "2023-06-06T18:23:29Z",
+      "achievement_id": 276
+    },
+    {
+      "achieved_at": "2023-05-31T09:51:40Z",
+      "achievement_id": 21
+    },
+    {
+      "achieved_at": "2023-05-19T15:36:48Z",
+      "achievement_id": 16
+    },
+    {
+      "achieved_at": "2023-05-19T15:01:29Z",
+      "achievement_id": 40
+    },
+    {
+      "achieved_at": "2023-05-14T16:21:24Z",
+      "achievement_id": 152
+    },
+    {
+      "achieved_at": "2023-05-09T21:09:13Z",
+      "achievement_id": 59
+    },
+    {
+      "achieved_at": "2023-05-08T01:18:41Z",
+      "achievement_id": 66
+    },
+    {
+      "achieved_at": "2023-05-07T19:50:40Z",
+      "achievement_id": 20
+    },
+    {
+      "achieved_at": "2023-04-28T16:04:44Z",
+      "achievement_id": 65
+    },
+    {
+      "achieved_at": "2023-04-25T15:45:14Z",
+      "achievement_id": 58
+    },
+    {
+      "achieved_at": "2023-04-23T20:49:52Z",
+      "achievement_id": 128
+    },
+    {
+      "achieved_at": "2023-04-21T14:23:58Z",
+      "achievement_id": 141
+    },
+    {
+      "achieved_at": "2023-04-21T14:02:51Z",
+      "achievement_id": 3
+    },
+    {
+      "achieved_at": "2023-04-15T12:53:02Z",
+      "achievement_id": 31
+    },
+    {
+      "achieved_at": "2023-04-08T16:11:27Z",
+      "achievement_id": 57
+    },
+    {
+      "achieved_at": "2023-02-28T18:13:56Z",
+      "achievement_id": 272
+    },
+    {
+      "achieved_at": "2023-02-28T18:13:56Z",
+      "achievement_id": 72
+    },
+    {
+      "achieved_at": "2023-02-20T11:11:59Z",
+      "achievement_id": 121
+    },
+    {
+      "achieved_at": "2023-02-14T16:44:51Z",
+      "achievement_id": 176
+    },
+    {
+      "achieved_at": "2023-02-14T16:14:48Z",
+      "achievement_id": 15
+    },
+    {
+      "achieved_at": "2023-02-13T16:45:30Z",
+      "achievement_id": 95
+    },
+    {
+      "achieved_at": "2023-02-13T16:42:39Z",
+      "achievement_id": 148
+    },
+    {
+      "achieved_at": "2023-02-13T16:02:27Z",
+      "achievement_id": 120
+    },
+    {
+      "achieved_at": "2023-02-12T18:38:26Z",
+      "achievement_id": 127
+    },
+    {
+      "achieved_at": "2023-02-10T18:30:03Z",
+      "achievement_id": 1
+    },
+    {
+      "achieved_at": "2023-02-10T18:20:11Z",
+      "achievement_id": 119
+    },
+    {
+      "achieved_at": "2022-07-05T09:57:33Z",
+      "achievement_id": 43
+    },
+    {
+      "achieved_at": "2022-07-05T09:02:40Z",
+      "achievement_id": 64
+    },
+    {
+      "achieved_at": "2022-07-04T19:10:36Z",
+      "achievement_id": 63
+    },
+    {
+      "achieved_at": "2022-07-04T19:08:34Z",
+      "achievement_id": 124
+    },
+    {
+      "achieved_at": "2022-07-04T19:01:41Z",
+      "achievement_id": 123
+    },
+    {
+      "achieved_at": "2021-12-15T08:44:42Z",
+      "achievement_id": 122
+    },
+    {
+      "achieved_at": "2021-12-15T06:56:59Z",
+      "achievement_id": 80
+    },
+    {
+      "achieved_at": "2021-12-15T06:39:43Z",
+      "achievement_id": 103
+    },
+    {
+      "achieved_at": "2021-12-15T06:39:43Z",
+      "achievement_id": 79
+    },
+    {
+      "achieved_at": "2021-12-15T06:37:09Z",
+      "achievement_id": 71
+    },
+    {
+      "achieved_at": "2021-12-15T06:33:56Z",
+      "achievement_id": 56
+    },
+    {
+      "achieved_at": "2021-12-15T06:07:40Z",
+      "achievement_id": 55
+    }
+  ],
+  "rank_history": {
+    "mode": "osu",
+    "data": [
+      226487,
+      226607,
+      226736,
+      226854,
+      226981,
+      227084,
+      227230,
+      227359,
+      227489,
+      227634,
+      227777,
+      227909,
+      228020,
+      228125,
+      228248,
+      228360,
+      228488,
+      228636,
+      228762,
+      228865,
+      228991,
+      229106,
+      229233,
+      229375,
+      229499,
+      229598,
+      229722,
+      229850,
+      229955,
+      230103,
+      230231,
+      230352,
+      230478,
+      230603,
+      230737,
+      230866,
+      230989,
+      231146,
+      231276,
+      231388,
+      231519,
+      231648,
+      231804,
+      231965,
+      232113,
+      232235,
+      232402,
+      232556,
+      232703,
+      232846,
+      232970,
+      233103,
+      233261,
+      233374,
+      233533,
+      233668,
+      233826,
+      233966,
+      234111,
+      234244,
+      234405,
+      224921,
+      225179,
+      225433,
+      225679,
+      225925,
+      226136,
+      226354,
+      226568,
+      226783,
+      226967,
+      227157,
+      227327,
+      227503,
+      227686,
+      227899,
+      228130,
+      228342,
+      228539,
+      228716,
+      228888,
+      229062,
+      229240,
+      229444,
+      229636,
+      229803,
+      229975,
+      230140,
+      230304,
+      230304
+    ]
+  },
+  "rankHistory": {
+    "mode": "osu",
+    "data": [
+      226487,
+      226607,
+      226736,
+      226854,
+      226981,
+      227084,
+      227230,
+      227359,
+      227489,
+      227634,
+      227777,
+      227909,
+      228020,
+      228125,
+      228248,
+      228360,
+      228488,
+      228636,
+      228762,
+      228865,
+      228991,
+      229106,
+      229233,
+      229375,
+      229499,
+      229598,
+      229722,
+      229850,
+      229955,
+      230103,
+      230231,
+      230352,
+      230478,
+      230603,
+      230737,
+      230866,
+      230989,
+      231146,
+      231276,
+      231388,
+      231519,
+      231648,
+      231804,
+      231965,
+      232113,
+      232235,
+      232402,
+      232556,
+      232703,
+      232846,
+      232970,
+      233103,
+      233261,
+      233374,
+      233533,
+      233668,
+      233826,
+      233966,
+      234111,
+      234244,
+      234405,
+      224921,
+      225179,
+      225433,
+      225679,
+      225925,
+      226136,
+      226354,
+      226568,
+      226783,
+      226967,
+      227157,
+      227327,
+      227503,
+      227686,
+      227899,
+      228130,
+      228342,
+      228539,
+      228716,
+      228888,
+      229062,
+      229240,
+      229444,
+      229636,
+      229803,
+      229975,
+      230140,
+      230304,
+      230304
+    ]
+  },
+  "ranked_and_approved_beatmapset_count": 6,
+  "unranked_beatmapset_count": 4
+}
