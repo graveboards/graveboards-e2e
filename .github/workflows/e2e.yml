@@ -28,25 +28,25 @@ jobs:
             # stack/docker-compose.yml builds from ../graveboards-backend and
             # ../graveboards-frontend, so all three repos sit side by side.
             - name: Check out the suite
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
               with:
                   path: e2e
 
             - name: Check out the frontend
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
               with:
                   repository: graveboards/graveboards-frontend
                   ref: ${{ inputs.frontend_ref || 'master' }}
                   path: graveboards-frontend
 
             - name: Check out the backend
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
               with:
                   repository: graveboards/graveboards-backend
                   ref: ${{ inputs.backend_ref || 'master' }}
                   path: graveboards-backend
 
-            - uses: actions/setup-node@v4
+            - uses: actions/setup-node@v7
               with:
                   node-version: 22
                   cache: npm
@@ -100,7 +100,7 @@ jobs:
 
             - name: Upload the report
               if: failure()
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                   name: playwright-report
                   path: |
@@ -110,7 +110,7 @@ jobs:
 
             - name: Upload the junit results
               if: always()
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                   name: junit
                   path: e2e/junit.xml
