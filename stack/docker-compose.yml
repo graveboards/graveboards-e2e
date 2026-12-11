@@ -1,0 +1,103 @@
+name: graveboards-e2e
+
+services:
+    postgresql:
+        image: postgres:16-alpine
+        environment:
+            POSTGRES_USER: ${POSTGRESQL_USERNAME}
+            POSTGRES_PASSWORD: ${POSTGRESQL_PASSWORD}
+            POSTGRES_DB: ${POSTGRESQL_DATABASE}
+            POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+        volumes:
+            - postgres-data:/var/lib/postgresql/data
+            - ./docker-init:/docker-entrypoint-initdb.d:ro
+        healthcheck:
+            test: ["CMD-SHELL", "pg_isready -U ${POSTGRESQL_USERNAME} -d ${POSTGRESQL_DATABASE}"]
+            interval: 10s
+            timeout: 3s
+            retries: 20
+
+    redis:
+        image: redis:7-alpine
+        healthcheck:
+            test: ["CMD", "redis-cli", "ping"]
+            interval: 10s
+            timeout: 3s
+            retries: 20
+
+    backend:
+        build:
+            context: ${BACKEND_CONTEXT:-../../graveboards-backend}
+            target: runner
+        # Write the bind mount as the invoking user, so the checkout stays editable and
+        # removable without sudo.
+        user: "${E2E_UID:-1000}:${E2E_GID:-1000}"
+        environment:
+            ENV: dev
+            DISABLE_SECURITY: "false"
+            QUIET: "true"
+            JWT_SECRET_KEY: ${JWT_SECRET_KEY}
+            JWT_ALGORITHM: HS256
+            BASE_URL: ${BACKEND_ISSUER}
+            POSTGRESQL_HOST: postgresql
+            POSTGRESQL_PORT: "5432"
+            POSTGRESQL_USERNAME: ${POSTGRESQL_USERNAME}
+            POSTGRESQL_PASSWORD: ${POSTGRESQL_PASSWORD}
+            POSTGRESQL_DATABASE: ${POSTGRESQL_DATABASE}
+            REDIS_HOST: redis
+            REDIS_PORT: "6379"
+            REDIS_DB: "0"
+            DEV_USER_ID: ${TEST_USER_ID}
+            DEV_ADMIN_USER_ID: ${TEST_ADMIN_ID}
+            # Empty by default, which keeps the beatmapset preview offline: the backend
+            # falls back to the stored snapshot. stack/up.sh sets them for network runs.
+            OSU_CLIENT_ID: ${OSU_CLIENT_ID:-}
+            OSU_CLIENT_SECRET: ${OSU_CLIENT_SECRET:-}
+            # Background services would hit the live osu! API and mutate the database
+            # mid-run; only the request handler is needed by the suite.
+            SERVICES_PROFILE_FETCHER_ENABLED: "false"
+            SERVICES_SCORE_FETCHER_ENABLED: "false"
+            SERVICES_RANKED_MAP_SWEEPER_ENABLED: "false"
+            SERVICES_RULE_VALIDATION_ENABLED: "false"
+            SERVICES_QUEUE_REQUEST_HANDLER_ENABLED: "true"
+        volumes:
+            - ./bootstrap.e2e.yaml:/app/config/bootstrap.yaml:ro
+            - ./instance:/app/instance
+        ports:
+            - "8000:8000"
+        depends_on:
+            postgresql:
+                condition: service_healthy
+            redis:
+                condition: service_healthy
+        healthcheck:
+            # The endpoint answers 200 even when a dependency is down, so the body decides.
+            test: ["CMD-SHELL", "curl -fsS http://localhost:8000/api/v1/health | grep -q '\"status\": \"healthy\"'"]
+            interval: 30s
+            timeout: 5s
+            retries: 30
+            start_period: 20s
+
+    frontend:
+        build:
+            context: ${FRONTEND_CONTEXT:-../../graveboards-frontend}
+            target: production
+        environment:
+            SESSION_SECRET: ${SESSION_SECRET}
+            INTERNAL_API_URL: http://backend:8000/api/v1
+            APP_URL: ${BASE_URL}
+        ports:
+            - "3000:3000"
+        depends_on:
+            backend:
+                condition: service_healthy
+        healthcheck:
+            # Through the proxy, so a frontend that cannot reach the backend is unhealthy.
+            test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/api/v1/health | grep -q '\"status\": \"healthy\"'"]
+            interval: 30s
+            timeout: 5s
+            retries: 30
+            start_period: 15s
+
+volumes:
+    postgres-data:

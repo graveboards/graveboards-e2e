@@ -1,0 +1,28 @@
+master_queue:
+    name: "Graveboards Queue"
+    description: "Master queue for beatmaps to receive leaderboards"
+    user_id: 4452992
+
+extra_queues: []
+
+# Both identities are beatmapset fixtures, so they already have a profile row; a queue
+# whose owner has no profile crashes the queue page.
+initial_users:
+    -   user_id: 4452992
+        roles: [ admin ]
+        generate_api_key: true
+        enable_score_fetcher: false
+    -   user_id: 8990701
+        roles: [ ]
+        generate_api_key: false
+        enable_score_fetcher: false
+
+initial_roles:
+    - admin
+
+setup_steps:
+    - seed_roles
+    - seed_users
+    - seed_dev_identities
+    - seed_api_keys
+    - seed_queues
