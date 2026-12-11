@@ -1,0 +1,128 @@
+name: e2e
+
+on:
+    push:
+        branches: [master]
+    pull_request:
+    schedule:
+        - cron: "0 3 * * *"
+    workflow_dispatch:
+        inputs:
+            frontend_ref:
+                description: Frontend branch or SHA to test against
+                default: master
+            backend_ref:
+                description: Backend branch or SHA to test against
+                default: master
+
+concurrency:
+    group: e2e-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    test:
+        runs-on: ubuntu-latest
+        timeout-minutes: 40
+
+        steps:
+            # stack/docker-compose.yml builds from ../graveboards-backend and
+            # ../graveboards-frontend, so all three repos sit side by side.
+            - name: Check out the suite
+              uses: actions/checkout@v4
+              with:
+                  path: e2e
+
+            - name: Check out the frontend
+              uses: actions/checkout@v4
+              with:
+                  repository: graveboards/graveboards-frontend
+                  ref: ${{ inputs.frontend_ref || 'master' }}
+                  path: graveboards-frontend
+
+            - name: Check out the backend
+              uses: actions/checkout@v4
+              with:
+                  repository: graveboards/graveboards-backend
+                  ref: ${{ inputs.backend_ref || 'master' }}
+                  path: graveboards-backend
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+                  cache: npm
+                  cache-dependency-path: e2e/package-lock.json
+
+            - name: Install dependencies
+              working-directory: e2e
+              run: |
+                  npm ci
+                  npx playwright install --with-deps chromium
+
+            # The secrets context is not available in a step `if`, so the presence of the
+            # osu! credentials is decided here and read back as an output.
+            - name: Check for osu! credentials
+              id: osu
+              if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+              env:
+                  OSU_CLIENT_ID: ${{ secrets.OSU_CLIENT_ID }}
+              run: |
+                  if [ -n "$OSU_CLIENT_ID" ]; then
+                    echo "present=true" >> "$GITHUB_OUTPUT"
+                  else
+                    echo "present=false" >> "$GITHUB_OUTPUT"
+                  fi
+
+            - name: Start and seed the stack
+              working-directory: e2e
+              run: stack/up.sh
+
+            - name: Run the suite
+              working-directory: e2e
+              run: npx playwright test
+
+            # Only on the nightly and manual runs: the @network specs need live osu!
+            # credentials and a backend that talks to the real API.
+            - name: Restart the stack with osu! credentials
+              if: steps.osu.outputs.present == 'true'
+              working-directory: e2e
+              env:
+                  OSU_CLIENT_ID: ${{ secrets.OSU_CLIENT_ID }}
+                  OSU_CLIENT_SECRET: ${{ secrets.OSU_CLIENT_SECRET }}
+              run: NETWORK=1 stack/up.sh
+
+            - name: Run the network specs
+              if: steps.osu.outputs.present == 'true'
+              working-directory: e2e
+              env:
+                  OSU_CLIENT_ID: ${{ secrets.OSU_CLIENT_ID }}
+                  OSU_CLIENT_SECRET: ${{ secrets.OSU_CLIENT_SECRET }}
+              run: npm run test:network
+
+            - name: Upload the report
+              if: failure()
+              uses: actions/upload-artifact@v4
+              with:
+                  name: playwright-report
+                  path: |
+                      e2e/playwright-report/
+                      e2e/test-results/
+                  retention-days: 7
+
+            - name: Upload the junit results
+              if: always()
+              uses: actions/upload-artifact@v4
+              with:
+                  name: junit
+                  path: e2e/junit.xml
+                  retention-days: 7
+
+            # Logs have to be read while the containers still exist.
+            - name: Dump backend and frontend logs
+              if: failure()
+              working-directory: e2e
+              run: docker compose --env-file .env -f stack/docker-compose.yml logs --tail=200 backend frontend
+
+            - name: Stop the stack
+              if: always()
+              working-directory: e2e
+              run: stack/down.sh
