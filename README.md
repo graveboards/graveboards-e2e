@@ -93,12 +93,13 @@ worker, and delete it afterwards.
 
 ## CI
 
-`.github/workflows/e2e.yml` runs on push to `master`, on pull requests and nightly. It
+`.github/workflows/e2e.yml` runs on push to `master`, on pull requests and manually
+(`workflow_dispatch`, with optional frontend/backend ref overrides). It
 checks out this repository next to `graveboards-frontend` and `graveboards-backend`,
 because the compose build contexts are sibling paths. Then it starts and seeds the
 stack, runs the suite, uploads `playwright-report/` and `test-results/` on failure and
 `junit.xml` always, and tears the stack down.
 
 All three repositories are public, so the default workflow token covers the checkouts.
-The nightly and manual runs also execute the `@network` specs when `OSU_CLIENT_ID` and
+Manual runs also execute the `@network` specs when `OSU_CLIENT_ID` and
 `OSU_CLIENT_SECRET` are present.

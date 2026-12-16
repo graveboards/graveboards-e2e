@@ -4,8 +4,6 @@ on:
     push:
         branches: [master]
     pull_request:
-    schedule:
-        - cron: "0 3 * * *"
     workflow_dispatch:
         inputs:
             frontend_ref:
@@ -62,7 +60,7 @@ jobs:
             # osu! credentials is decided here and read back as an output.
             - name: Check for osu! credentials
               id: osu
-              if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+              if: github.event_name == 'workflow_dispatch'
               env:
                   OSU_CLIENT_ID: ${{ secrets.OSU_CLIENT_ID }}
               run: |
@@ -80,7 +78,7 @@ jobs:
               working-directory: e2e
               run: npx playwright test
 
-            # Only on the nightly and manual runs: the @network specs need live osu!
+            # Only on manual runs: the @network specs need live osu!
             # credentials and a backend that talks to the real API.
             - name: Restart the stack with osu! credentials
               if: steps.osu.outputs.present == 'true'
